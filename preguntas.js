@@ -4,7 +4,1838 @@
 
 const BBDD_PREGUNTAS = [
   // ================= UNIDAD 2 - REPASO =================
+  
   {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla de contingencia de 2×2 se cruza Sexo (Hombre/Mujer) con Bachillerato (Ciencias/Humanidades) en 34 estudiantes: Hombre (10 Ciencias, 10 Humanidades) y Mujer (3 Ciencias, 11 Humanidades). Calcule la frecuencia teórica correspondiente a Hombre-Ciencias:",
+    "opciones": ["7,647", "12,353", "5,353"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "Con los datos de 34 estudiantes: Hombre (10 Ciencias, 10 Humanidades) y Mujer (3 Ciencias, 11 Humanidades), calcule el valor del estadístico χ²:",
+    "opciones": ["2,846", "5,537", "1,423"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una muestra de 34 estudiantes clasificados en una tabla 2×2 sobre Sexo y Bachillerato se obtiene χ² = 2,846. Calcule el coeficiente de contingencia C:",
+    "opciones": ["0,277", "0,077", "0,534"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla 2×2 de 34 estudiantes se obtiene un coeficiente de contingencia C = 0,277, siendo el valor máximo posible para esa tabla Cmáx = 0,707. ¿Cómo se interpreta la intensidad de la relación entre las variables?",
+    "opciones": ["Relación entre baja y moderada", "Relación casi nula", "Relación perfecta"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla de contingencia con 400 participantes se obtienen las siguientes frecuencias observadas: X0-Y0 = 160, X0-Y1 = 70, X1-Y0 = 60, X1-Y1 = 110. Calcule el valor de χ²:",
+    "opciones": ["46,38", "23,19", "126,50"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una investigación con 400 sujetos en una tabla 2×2 se obtiene un estadístico χ² = 46,38. Calcule el coeficiente de contingencia C:",
+    "opciones": ["0,32", "0,10", "0,46"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "Con los datos de 400 participantes: n11 = 160, n12 = 70, n21 = 60, n22 = 110, calcule el coeficiente V de Cramer:",
+    "opciones": ["0,34", "0,12", "0,68"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla 2×2 con n = 400 se tienen las frecuencias conjuntas: n11 = 160, n12 = 70, n21 = 60, n22 = 110. Calcule el coeficiente φ (phi):",
+    "opciones": ["0,34", "-0,34", "0,17"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En un ensayo clínico con 150 pacientes se evalúa la mejoría según el fármaco administrado (A, B o C). Los marginales de fila son 50 para cada fármaco, y en total mejoran 100 pacientes y no mejoran 50. Calcule la frecuencia teórica de mejorar tras recibir el fármaco B:",
+    "opciones": ["33,3", "16,7", "50,0"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una muestra de 150 pacientes evaluados en una tabla 3×2 se obtiene un valor de χ² = 10,5. Calcule el coeficiente de contingencia C:",
+    "opciones": ["0,256", "0,065", "0,512"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla de contingencia de 3 filas y 2 columnas con n = 150 sujetos se obtiene χ² = 10,5. ¿Se puede calcular el valor máximo del coeficiente de contingencia (Cmáx) para esta tabla?",
+    "opciones": ["No, porque el número de filas es distinto al de columnas", "Sí, y su valor es 0,707", "Sí, y su valor es 0,816"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En un estudio con 800 escolares sobre dificultades de aprendizaje (Disortografía/Disgrafía) y Sexo (Niño/Niña) se obtiene χ² = 17,83. Calcule el coeficiente V de Cramer:",
+    "opciones": ["0,15", "0,02", "0,30"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla de contingencia de 2 filas y 3 columnas (Sexo × Modalidad de Bachillerato) con n = 40 estudiantes: Hombre (10 Ciencias, 10 Humanidades, 3 Artes) y Mujer (3 Ciencias, 11 Humanidades, 3 Artes). Calcule el valor de χ²:",
+    "opciones": ["2,985", "1,492", "5,970"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una muestra de 40 estudiantes clasificados en una tabla de 2×3 se obtiene χ² = 2,985. Calcule el coeficiente de contingencia C:",
+    "opciones": ["0,263", "0,069", "0,526"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "Si en una tabla de contingencia 2×2 se codifican las variables en 0 (ausencia) y 1 (presencia) y se obtiene un coeficiente φ = -0,42, ¿cómo debe interpretarse este signo?",
+    "opciones": ["Los sujetos tienden a estar clasificados en 1 en una variable y en 0 en la otra", "Los sujetos tienden a presentar ausencia (0) en ambas variables", "No existe relación porque el índice es negativo"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En un estudio con 5 estudiantes evaluados en Matemáticas se obtienen las siguientes notas: Estudiante 1 = 5; Estudiante 2 = 5; Estudiante 3 = 7; Estudiante 4 = 8; Estudiante 5 = 8. ¿Qué rangos corresponden a los estudiantes 1, 3 y 4 respectivamente para calcular Spearman?",
+    "opciones": ["1,5; 3; 4,5", "1; 3; 4", "1,5; 2; 3,5"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "Cuando al calcular el coeficiente de correlación por rangos de Spearman existen empates en las puntuaciones, ¿qué procedimiento recomienda el manual para obtener el valor exacto?",
+    "opciones": ["Aplicar el coeficiente de correlación de Pearson sobre los rangos ya asignados", "Eliminar los sujetos empatados de la muestra", "Sumar 0,5 a la constante 6 del numerador"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En términos empíricos, ¿qué valor del coeficiente V de Cramer suele considerarse prácticamente como un máximo habitual en la investigación psicológica?",
+    "opciones": ["0,60", "0,95", "0,25"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "Si al analizar la relación entre dos variables obtenemos un coeficiente V de Cramer igual a 0,30, ¿cómo conviene interpretarlo según el manual?",
+    "opciones": ["Como un valor intermedio, dado que rara vez se superan valores de 0,60", "Como una relación nula por estar más cerca de 0 que de 1", "Como una asociación perfecta"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla 2×2 con n = 200 sujetos: n11 = 80, n12 = 20, n21 = 30, n22 = 70. Calcule el valor de χ²:",
+    "opciones": ["50,51", "25,25", "101,01"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "Con los datos de 200 sujetos: n11 = 80, n12 = 20, n21 = 30, n22 = 70, calcule el coeficiente φ (phi):",
+    "opciones": ["0,503", "-0,503", "0,253"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla 2×2 de 200 sujetos se obtiene χ² = 50,51. Calcule el coeficiente de contingencia C:",
+    "opciones": ["0,449", "0,202", "0,503"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una muestra de n = 120 sujetos clasificados en una tabla de 3 filas y 4 columnas, se obtiene χ² = 48. Calcule el coeficiente V de Cramer:",
+    "opciones": ["0,447", "0,365", "0,200"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla de contingencia de 4 filas y 5 columnas con n = 250 sujetos, ¿cuál es el valor de 'm' que debe sustituirse en la fórmula del coeficiente V de Cramer?",
+    "opciones": ["4", "5", "20"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla de contingencia de 6 filas y 6 columnas, ¿cuál es el valor máximo que puede alcanzar el coeficiente de contingencia C?",
+    "opciones": ["0,913", "0,833", "0,950"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "Si en una tabla de contingencia 2×2 se cumple que el producto n11 × n22 es igual al producto n12 × n21, ¿qué valores tomarán los coeficientes φ, χ², C y V?",
+    "opciones": ["Todos serán exactamente iguales a 0", "φ valdrá 0, pero χ² será mayor que 0", "Todos valdrán 1"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla 2×2 con n = 100 sujetos: n11 = 15, n12 = 35, n21 = 35, n22 = 15. Calcule el coeficiente φ (phi):",
+    "opciones": ["-0,400", "0,400", "-0,160"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "Con los datos de 100 sujetos: n11 = 15, n12 = 35, n21 = 35, n22 = 15, calcule el valor del estadístico χ²:",
+    "opciones": ["16,00", "8,00", "32,00"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla 2×2 con n = 100 se obtiene χ² = 16,00. Calcule el coeficiente de contingencia C:",
+    "opciones": ["0,371", "0,400", "0,138"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "Para estudiar la relación entre 'Nivel de estudios' (Primarios, Secundarios, Universitarios) y 'Grado de satisfacción laboral' (Bajo, Medio, Alto), si las categorías son pocas y se dispone de una tabla 3×3, ¿qué estrategia se utiliza habitualmente?",
+    "opciones": ["Tablas de contingencia e índices como χ², C o V de Cramer", "Únicamente el coeficiente φ (phi)", "Únicamente el diagrama de dispersión"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "¿En qué situación de variables cuantitativas resulta apropiado utilizar el coeficiente de correlación por rangos de Spearman en lugar de Pearson?",
+    "opciones": ["Cuando las variables cuantitativas no siguen una distribución normal", "Cuando ambas variables son dicotómicas", "Cuando las variables tienen distribución normal y relación lineal"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una muestra de n = 6 sujetos, la suma de los cuadrados de las diferencias entre los rangos de dos variables ordinales es Σd² = 21. Calcule el coeficiente de Spearman:",
+    "opciones": ["0,400", "0,600", "0,300"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "Para una muestra de n = 6 sujetos se obtiene Σd² = 35. Calcule el coeficiente de correlación por rangos de Spearman:",
+    "opciones": ["0,000", "0,500", "-0,500"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En un grupo de n = 6 sujetos, la suma de las diferencias de rangos al cuadrado es Σd² = 56. Calcule el coeficiente de correlación de Spearman:",
+    "opciones": ["-0,600", "0,600", "-0,400"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una muestra de n = 6 sujetos, las diferencias de rangos entre X e Y son: 0, 0, 0, 0, 0, 0. ¿Cuánto vale el coeficiente de Spearman?",
+    "opciones": ["1,000", "0,000", "-1,000"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una muestra de n = 8 sujetos, la suma de las diferencias al cuadrado entre los rangos de X e Y es Σd² = 42. Calcule el coeficiente de Spearman:",
+    "opciones": ["0,500", "0,250", "0,750"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "Para n = 8 sujetos se obtiene Σd² = 126. Calcule el coeficiente de correlación por rangos de Spearman:",
+    "opciones": ["-0,500", "0,500", "0,000"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una muestra de n = 8 sujetos, la suma de las diferencias al cuadrado entre rangos es Σd² = 168. Calcule el coeficiente de Spearman:",
+    "opciones": ["-1,000", "1,000", "0,000"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En un estudio con n = 5 sujetos, las puntuaciones en X son (10, 15, 20, 25, 30) y en Y son (2, 4, 6, 8, 10). Sin hacer cálculos complejos, ¿cuál es el valor de rs?",
+    "opciones": ["1", "-1", "0"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En un grupo de n = 5 sujetos, las puntuaciones en X son (10, 20, 30, 40, 50) y en Y son (100, 80, 60, 40, 20). ¿Cuál es el valor del coeficiente de Spearman?",
+    "opciones": ["-1", "1", "0"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una muestra de n = 5 sujetos, las puntuaciones en X son (4, 8, 12, 16, 20) y en Y son (15, 5, 25, 10, 20). Calcule el coeficiente de correlación de Spearman:",
+    "opciones": ["0,500", "0,300", "0,700"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En un estudio con n = 5 sujetos, las puntuaciones en X son (3, 7, 11, 15, 19) y en Y son (20, 30, 10, 25, 5). Calcule el coeficiente de correlación por rangos de Spearman:",
+    "opciones": ["-0,500", "-0,300", "-0,700"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla de contingencia de 3 filas y 3 columnas con n = 90 sujetos, los marginales de fila son 30, 30 y 30, y los marginales de columna son 45, 30 y 15. ¿Cuál es la frecuencia teórica de la casilla (Fila 2, Columna 3)?",
+    "opciones": ["5", "10", "15"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla de contingencia con n = 90 sujetos, una celdilla presenta una frecuencia empírica ne = 12 y una frecuencia teórica nt = 5. ¿Cuánto aporta esa celdilla al cálculo de χ²?",
+    "opciones": ["9,80", "1,40", "4,08"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla de contingencia de 2 filas y 3 columnas con n = 100 sujetos: Fila 1 (20, 30, 10) y Fila 2 (20, 10, 10). Calcule el valor de χ²:",
+    "opciones": ["4,17", "2,08", "8,33"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla de contingencia de 2 filas y 3 columnas con n = 100 se obtiene χ² = 4,167. Calcule el coeficiente V de Cramer:",
+    "opciones": ["0,204", "0,144", "0,042"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla de contingencia 2×3 con n = 100 se obtiene χ² = 4,167. Calcule el coeficiente de contingencia C:",
+    "opciones": ["0,200", "0,040", "0,400"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "¿Por qué el estadístico χ² nunca puede adoptar valores negativos?",
+    "opciones": ["Porque en su fórmula las diferencias entre frecuencias empíricas y teóricas se elevan al cuadrado y las teóricas son positivas", "Porque se calcula aplicando siempre una raíz cuadrada", "Porque es un porcentaje condicionado"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "Si en una tabla de contingencia multiplicamos por 3 las frecuencias de todas las casillas, ¿qué sucede con el coeficiente V de Cramer?",
+    "opciones": ["Permanece exactamente igual", "Se multiplica por 3", "Se multiplica por √3"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "Si multiplicamos por 4 todas las frecuencias de una tabla de contingencia, ¿qué ocurre con el coeficiente de contingencia C?",
+    "opciones": ["No varía, ya que tanto χ² como n se multiplican por 4 y se cancelan", "Se multiplica por 4", "Se multiplica por 2"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla 2×2 con n = 50 sujetos, las frecuencias observadas son: n11 = 20, n12 = 5, n21 = 10, n22 = 15. Calcule el coeficiente φ (phi):",
+    "opciones": ["0,408", "0,204", "0,500"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "Con los datos n11 = 20, n12 = 5, n21 = 10, n22 = 15 (n = 50), calcule el valor del estadístico χ²:",
+    "opciones": ["8,33", "4,17", "16,67"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla 2×2 de 50 sujetos se obtiene χ² = 8,333. Calcule el coeficiente de contingencia C:",
+    "opciones": ["0,378", "0,143", "0,408"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla de contingencia, la notación 'n2+' representa:",
+    "opciones": ["La frecuencia marginal de la segunda fila", "La frecuencia marginal de la segunda columna", "La frecuencia conjunta de la fila 2 y columna 2"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla de contingencia con n = 250 sujetos, la frecuencia conjunta de la casilla (1,2) es n12 = 35. ¿Cuál es el porcentaje del total correspondiente a esa casilla?",
+    "opciones": ["14%", "35%", "7%"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla de contingencia, la columna Y1 tiene un total marginal de 80 sujetos, de los cuales 24 pertenecen a la fila X1 y 56 a la fila X2. ¿Cuál es el porcentaje condicionado a Y1 de la casilla (X2, Y1)?",
+    "opciones": ["70%", "56%", "30%"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "Cuando queremos representar gráficamente una tabla de contingencia mediante un diagrama de barras adosadas, ¿qué representan las barras que aparecen juntas en cada categoría del eje horizontal?",
+    "opciones": ["Las distintas modalidades de la segunda variable", "Los totales marginales de ambas variables", "Las frecuencias teóricas frente a las empíricas"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una muestra de n = 9 sujetos, la suma de las diferencias al cuadrado entre los rangos de dos variables ordinales es Σd² = 60. Calcule el coeficiente de Spearman:",
+    "opciones": ["0,500", "0,250", "0,750"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En un grupo de n = 9 sujetos se obtiene Σd² = 120. Calcule el coeficiente de correlación por rangos de Spearman:",
+    "opciones": ["0,000", "0,500", "-0,500"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "Para una muestra de n = 9 sujetos, la suma de los cuadrados de las diferencias entre rangos es Σd² = 180. Calcule el coeficiente de Spearman:",
+    "opciones": ["-0,500", "0,500", "-0,750"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla 2×2 con n = 120 sujetos: n11 = 45, n12 = 15, n21 = 15, n22 = 45. Calcule el coeficiente φ (phi):",
+    "opciones": ["0,500", "0,250", "0,750"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "Con los datos n11 = 45, n12 = 15, n21 = 15, n22 = 45 (n = 120), calcule el estadístico χ²:",
+    "opciones": ["30,00", "15,00", "60,00"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una muestra de n = 120 sujetos en una tabla 2×2 se obtiene χ² = 30,00. Calcule el coeficiente de contingencia C:",
+    "opciones": ["0,447", "0,200", "0,500"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "¿Qué ocurre con el coeficiente de contingencia C a medida que aumenta el número de filas y columnas (k) en una tabla cuadrada bajo asociación perfecta?",
+    "opciones": ["Su valor máximo (Cmáx) se aproxima cada vez más a 1, sin llegar nunca a alcanzarlo", "Su valor máximo disminuye acercándose a 0", "Su valor máximo es siempre 0,707 independientemente de k"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla de contingencia de 7 filas y 7 columnas, ¿cuál es el valor máximo que puede alcanzar el coeficiente de contingencia C?",
+    "opciones": ["0,926", "0,857", "0,962"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla de contingencia de 3 filas y 4 columnas con n = 180 sujetos se obtiene χ² = 36. Calcule el coeficiente V de Cramer:",
+    "opciones": ["0,316", "0,258", "0,447"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla de contingencia de 3 filas y 4 columnas con n = 180 sujetos se obtiene χ² = 36. Calcule el coeficiente de contingencia C:",
+    "opciones": ["0,408", "0,167", "0,316"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una muestra de n = 4 sujetos, las puntuaciones en X son (5, 12, 18, 25) y en Y son (30, 22, 14, 8). Calcule el coeficiente de correlación de Spearman:",
+    "opciones": ["-1,000", "1,000", "-0,800"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En un grupo de n = 4 sujetos, las puntuaciones en X son (2, 6, 10, 14) y en Y son (10, 20, 30, 15). Calcule el coeficiente de correlación por rangos de Spearman:",
+    "opciones": ["0,400", "0,800", "0,200"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una muestra de n = 4 sujetos, las puntuaciones en X son (100, 200, 300, 400) y en Y son (50, 40, 60, 30). Calcule el coeficiente de Spearman:",
+    "opciones": ["-0,400", "0,400", "-0,800"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "Al ordenar 8 puntuaciones de menor a mayor para calcular el coeficiente de Spearman, cuatro sujetos obtienen exactamente la misma puntuación y ocupan las posiciones 3ª, 4ª, 5ª y 6ª. ¿Qué rango promedio se les asigna?",
+    "opciones": ["4,5", "4", "5"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla de contingencia, ¿qué nombre recibe la distribución de frecuencias de una variable (por ejemplo, Y) considerando únicamente a los sujetos que pertenecen a una categoría específica de la otra variable (por ejemplo, X = Mujer)?",
+    "opciones": ["Distribución condicionada de Y dado X = Mujer", "Distribución marginal de Y", "Distribución conjunta de X e Y"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla 2×2 con n = 160 sujetos: n11 = 20, n12 = 60, n21 = 60, n22 = 20. Calcule el coeficiente φ (phi):",
+    "opciones": ["-0,500", "0,500", "-0,250"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "Con los datos de 160 sujetos: n11 = 20, n12 = 60, n21 = 60, n22 = 20, calcule el valor del estadístico χ²:",
+    "opciones": ["40,00", "20,00", "80,00"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla 2×2 de 160 sujetos se obtiene χ² = 40,00. Calcule el coeficiente V de Cramer:",
+    "opciones": ["0,500", "0,250", "0,447"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla 2×2 de 160 sujetos se obtiene χ² = 40,00. Calcule el coeficiente de contingencia C:",
+    "opciones": ["0,447", "0,500", "0,200"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "¿Qué índice de asociación entre variables ordinales menciona el manual junto a Spearman para el caso en que las variables adopten un número amplio de valores?",
+    "opciones": ["El coeficiente tau-b de Kendall", "El coeficiente V de Cramer", "El coeficiente de contingencia C"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "Cuando dos variables ordinales adoptan un número reducido de valores y se analizan mediante tablas de contingencia, ¿qué índices específicos diseñados para variables ordinales menciona el manual (aunque excedan su alcance introductorio)?",
+    "opciones": ["La d de Sommers y el coeficiente Gamma", "El coeficiente phi y la V de Cramer", "La covarianza y el coeficiente de Pearson"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla de contingencia de 2 filas y 2 columnas con n = 200 sujetos, los totales marginales de fila son 80 y 120, y los totales marginales de columna son 100 y 100. Si la frecuencia empírica n11 = 50, calcule el valor de χ²:",
+    "opciones": ["8,33", "4,17", "16,67"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "Con n = 200, marginales de fila (80 y 120), marginales de columna (100 y 100) y n11 = 50 en una tabla 2×2, calcule el coeficiente φ (phi):",
+    "opciones": ["0,204", "0,408", "-0,204"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una muestra de n = 10 sujetos, la suma de las diferencias al cuadrado entre los rangos de dos variables ordinales es Σd² = 82,5. Calcule el coeficiente de Spearman:",
+    "opciones": ["0,500", "0,250", "0,750"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "Para n = 10 sujetos se obtiene Σd² = 247,5. Calcule el coeficiente de correlación por rangos de Spearman:",
+    "opciones": ["-0,500", "0,500", "-0,250"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla de contingencia 3×3 con n = 300 sujetos se obtiene un valor de χ² = 75. Calcule el coeficiente V de Cramer:",
+    "opciones": ["0,354", "0,500", "0,250"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla de contingencia 3×3 con n = 300 sujetos se obtiene χ² = 75. Calcule el coeficiente de contingencia C:",
+    "opciones": ["0,447", "0,354", "0,200"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla 2×2 con n = 90 sujetos: n11 = 30, n12 = 15, n21 = 15, n22 = 30. Calcule el valor del estadístico χ²:",
+    "opciones": ["10,00", "5,00", "20,00"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "Con los datos n11 = 30, n12 = 15, n21 = 15, n22 = 30 (n = 90), calcule el coeficiente φ (phi):",
+    "opciones": ["0,333", "0,667", "0,111"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una muestra de n = 90 sujetos en una tabla 2×2 se obtiene χ² = 10,00. Calcule el coeficiente de contingencia C:",
+    "opciones": ["0,316", "0,100", "0,333"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "Si en una investigación se obtiene un coeficiente de correlación de Spearman rs = 0,03, ¿qué conclusión debemos extraer?",
+    "opciones": ["Existe muy poca o nula relación monotónica entre ambas variables", "Existe una relación inversa muy fuerte", "Los cálculos son erróneos porque rs debe ser mayor que 0,10"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla de contingencia de 2 filas y 5 columnas con n = 200 sujetos se obtiene χ² = 32. Calcule el coeficiente V de Cramer:",
+    "opciones": ["0,400", "0,200", "0,283"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla de contingencia de 2 filas y 5 columnas con n = 200 sujetos se obtiene χ² = 32. Calcule el coeficiente de contingencia C:",
+    "opciones": ["0,371", "0,400", "0,138"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla 2×2 con n = 100 sujetos: n11 = 10, n12 = 40, n21 = 40, n22 = 10. Calcule el coeficiente φ (phi):",
+    "opciones": ["-0,600", "0,600", "-0,360"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "Con los datos n11 = 10, n12 = 40, n21 = 40, n22 = 10 (n = 100), calcule el estadístico χ²:",
+    "opciones": ["36,00", "18,00", "72,00"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla 2×2 con n = 100 se obtiene χ² = 36,00. Calcule el coeficiente de contingencia C:",
+    "opciones": ["0,514", "0,600", "0,265"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una muestra de n = 6 sujetos, las puntuaciones en X son (12, 15, 20, 22, 28, 35) y en Y son (18, 16, 14, 10, 8, 4). Calcule el coeficiente de correlación por rangos de Spearman:",
+    "opciones": ["-1,000", "1,000", "-0,943"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En un estudio con n = 6 sujetos, las puntuaciones en X son (10, 20, 30, 40, 50, 60) y en Y son (15, 25, 20, 35, 30, 45). Calcule el coeficiente de correlación de Spearman:",
+    "opciones": ["0,886", "0,771", "0,943"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una muestra de n = 5 sujetos, las puntuaciones en X son (5, 10, 15, 20, 25) y en Y son (2, 10, 6, 14, 18). Calcule el coeficiente de Spearman:",
+    "opciones": ["0,900", "0,800", "0,700"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En un grupo de n = 5 sujetos, las puntuaciones en X son (1, 2, 3, 4, 5) y en Y son (4, 5, 3, 1, 2). Calcule el coeficiente de correlación por rangos de Spearman:",
+    "opciones": ["-0,800", "-0,900", "-0,700"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "¿Por qué el estadístico χ² solo puede compararse directamente entre dos investigaciones cuando ambas tienen tablas de contingencia de las mismas dimensiones (I × J) y el mismo tamaño muestral (n)?",
+    "opciones": ["Porque el valor de χ² aumenta al incrementarse el tamaño de la muestra o el número de celdillas, careciendo de un límite superior fijo", "Porque χ² solo es válido cuando n es igual a 100", "Porque χ² cambia de signo según el tamaño de la tabla"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "Si en una tabla de contingencia de 2 filas y 2 columnas con n = 80 sujetos se obtiene un valor de χ² = 20, calcule el coeficiente V de Cramer:",
+    "opciones": ["0,500", "0,250", "0,447"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4 - Repaso",
+    "pregunta": "En una tabla de contingencia de 2 filas y 2 columnas con n = 80 sujetos se obtiene χ² = 20. Calcule el coeficiente de contingencia C:",
+    "opciones": ["0,447", "0,500", "0,200"],
+    "correcta": 0
+  }
+  ,{
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla de contingencia donde los valores de X se sitúan en las filas y los de Y en las columnas, ¿cómo se denomina al número de casos de cada celdilla dividido por el total de casos de Y y multiplicado por 100?",
+    "opciones": ["Porcentaje condicionado a filas", "Porcentaje condicionado a columnas", "Porcentaje del total"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una investigación se analiza la relación entre el nivel de ansiedad (Normal vs. Alto) y el resultado en un examen (Apto vs. No Apto) en 200 personas: Ansiedad Normal (100 Apto, 10 No Apto) y Ansiedad Alta (40 Apto, 50 No Apto). Calcule el valor del estadístico χ²:",
+    "opciones": ["25,40", "50,89", "33,12"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En un estudio con 200 personas sobre nivel de ansiedad y nota de examen se obtiene un valor de χ² = 50,893. Calcule el coeficiente de contingencia C:",
+    "opciones": ["0,203", "0,451", "0,707"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Si tenemos una tabla de contingencia de dimensiones 2×2 (dos variables dicotómicas), ¿cuál es el valor máximo que puede adoptar el coeficiente de contingencia C?",
+    "opciones": ["0,500", "0,707", "1,000"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una muestra de 200 participantes clasificados en una tabla 2×2, se obtiene un estadístico χ² = 50,893. Calcule el valor del coeficiente V de Cramer:",
+    "opciones": ["0,254", "0,504", "0,689"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En un estudio con 1000 estudiantes se cruza Altruismo (Sí/No) con Voluntariado (Sí/No): Altruismo Sí (250 Voluntarios, 150 No voluntarios) y Altruismo No (550 Voluntarios, 50 No voluntarios). Calcule el valor del estadístico χ²:",
+    "opciones": ["108,40", "117,50", "127,60"],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Con los siguientes datos de 1000 estudiantes clasificados según Altruismo y Voluntariado: Sí-Sí = 250, Sí-No = 150, No-Sí = 550, No-No = 50. Calcule el valor del coeficiente φ (phi):",
+    "opciones": ["-0,680", "-0,357", "0,289"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Si al calcular el coeficiente φ (phi) entre dos variables dicotómicas obtenemos un valor de -0,357, ¿qué conclusión debemos extraer?",
+    "opciones": ["No existe asociación porque el valor es negativo", "No existe asociación porque es cercano a cero", "Existe asociación entre ambas variables porque el valor es distinto de cero"],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una relación asimétrica entre dos variables cualitativas donde consideramos que el altruismo influye en hacer voluntariado, ¿cómo deben calcularse los porcentajes para interpretar la tabla de contingencia?",
+    "opciones": ["Sobre el total de la muestra (n)", "Condicionados a la variable altruismo", "Condicionados a la variable voluntariado"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Para estudiar la asociación entre las variables 'estado civil' (soltero, casado, viudo) y 'sexo' (hombre, mujer), ¿qué coeficiente evitaría utilizar?",
+    "opciones": ["Coeficiente C de contingencia", "Coeficiente V de Cramer", "Coeficiente φ (phi)"],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En un grupo de 400 personas se estudia la ansiedad (Baja/Alta) y la realización de una tarea (Sí/No): Ansiedad Baja (68 Sí, 92 No) y Ansiedad Alta (144 Sí, 96 No). Calcule el valor de χ²:",
+    "opciones": ["7,17", "11,80", "16,80"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una muestra de 400 sujetos se obtiene un valor de χ² = 11,80 en una tabla de contingencia 2×2. Calcule el coeficiente de contingencia C:",
+    "opciones": ["0,17", "0,45", "0,82"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Con un estadístico χ² = 11,80 obtenido en una tabla de contingencia de 2 filas y 2 columnas con n = 400, calcule el coeficiente V de Cramer:",
+    "opciones": ["0,029", "0,173", "0,689"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "¿Entre qué valores oscila el coeficiente de contingencia C?",
+    "opciones": ["Mayores o iguales a 0 y menores que 1", "Entre -1 y 1", "Entre 0 y 100"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla de contingencia con 100 personas se cruza Edad (<51 y >50) con Estrés (No y Sí): <51 años (12 No, 38 Sí) y >50 años (4 No, 46 Sí). Calcule el valor de χ²:",
+    "opciones": ["4,76", "12,34", "21,50"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En un estudio con 100 personas se obtiene un estadístico χ² = 4,762. Calcule el coeficiente de contingencia C:",
+    "opciones": ["0,212", "0,485", "0,810"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Con los siguientes datos de 100 personas cruzando Edad (<51 / >50) y Estrés (No / Sí): (<51, No)=12; (<51, Sí)=38; (>50, No)=4; (>50, Sí)=46. Calcule el coeficiente φ (phi):",
+    "opciones": ["0,150", "0,218", "0,436"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En un estudio con 100 pacientes se analiza la aceptación de tratamiento (Sí/No) según el trastorno (Depresión/Personalidad): Depresión (36 Sí, 4 No) y Personalidad (44 Sí, 16 No). Calcule χ²:",
+    "opciones": ["0", "4,17", "7,25"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Con los datos de 100 pacientes: Depresión-Sí = 36, Personalidad-Sí = 44, Depresión-No = 4, Personalidad-No = 16. Calcule el valor del coeficiente φ (phi):",
+    "opciones": ["0,204", "0,512", "0,800"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Dos profesores califican los TFM de 5 estudiantes: Estudiante 1 (7 y 6), Estudiante 2 (10 y 9), Estudiante 3 (5,5 y 5), Estudiante 4 (7,5 y 8,5), Estudiante 5 (9 y 9,5). Calcule el coeficiente de correlación por rangos de Spearman:",
+    "opciones": ["0,26", "0,65", "0,90"],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla de contingencia de 40 sujetos sobre Sexo y Grupo: Hombre-Control = 14, Hombre-Experimental = 9, Mujer-Control = 6, Mujer-Experimental = 11. Calcule el valor de χ²:",
+    "opciones": ["2,556", "4,120", "1,345"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Con los datos de 40 estudiantes: Hombre-Control = 14, Hombre-Experimental = 9, Mujer-Control = 6, Mujer-Experimental = 11. Calcule el coeficiente φ (phi):",
+    "opciones": ["0,253", "-0,253", "0,506"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En un estudio sobre la relación entre una prueba de lectura y la nota en Lengua en 10 estudiantes, la suma de las diferencias de rangos al cuadrado (Σd²) es igual a 298. Calcule el coeficiente de correlación de Spearman:",
+    "opciones": ["-0,806", "0,806", "-0,452"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "¿Qué indica un coeficiente de correlación de Spearman de rs = -0,806 entre dificultades lectoras y nota en Lengua?",
+    "opciones": ["A mayores puntuaciones en dificultades lectoras, menores notas en Lengua", "No existe relación lineal ni monotónica entre ambas variables", "A mayores dificultades lectoras, mayores notas en Lengua"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una investigación con 300 alumnos sobre la realización de la PEC en dos asignaturas (A y B): Asignatura A (60 Sí, 40 No) y Asignatura B (60 Sí, 140 No). Calcule el coeficiente φ (phi):",
+    "opciones": ["-0,680", "0,289", "-0,289"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Si en la Asignatura B hay 200 alumnos matriculados y el 30% ha realizado la PEC, ¿cuántos alumnos de dicha asignatura han hecho la PEC?",
+    "opciones": ["30", "60", "70"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla de contingencia, el número total de alumnos que ha realizado una prueba (sin distinguir por asignatura) se denomina frecuencia:",
+    "opciones": ["Marginal", "Conjunta", "Condicional"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "¿Qué representan las frecuencias teóricas (nt) que se calculan en una tabla de contingencia para obtener el estadístico χ²?",
+    "opciones": ["El número de observaciones que debería haber en cada celdilla si las variables fueran independientes", "El número de casos observados empíricamente en la muestra", "El porcentaje condicionado a cada fila"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla de contingencia de n = 200 sujetos, una fila tiene un total marginal de 110 y una columna tiene un total marginal de 140. ¿Cuál es la frecuencia teórica (nt) de la casilla donde se cruzan?",
+    "opciones": ["77", "63", "84"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Si multiplicamos por una constante (por ejemplo, por 2) todas las frecuencias de las casillas de una tabla de contingencia, ¿qué ocurre con el valor del estadístico χ²?",
+    "opciones": ["Permanece exactamente igual", "Aumenta (se multiplica por dicha constante)", "Disminuye a la mitad"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "¿Cuál es la principal limitación del estadístico χ² como medida de intensidad de la asociación?",
+    "opciones": ["No tiene un límite superior fijo y depende del tamaño de la muestra y de la tabla", "Solo puede aplicarse a variables dicotómicas", "Puede tomar valores negativos difíciles de interpretar"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "¿Cómo se calcula el coeficiente de contingencia máximo (Cmáx) en una tabla cuadrada de k filas y k columnas?",
+    "opciones": ["√((k - 1) / k)", "(k - 1) / k", "√(k / (k - 1))"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Calcule el valor máximo que puede alcanzar el coeficiente de contingencia C en una tabla de contingencia de 3 filas por 3 columnas:",
+    "opciones": ["0,707", "0,816", "0,866"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Calcule el valor máximo del coeficiente de contingencia C para una tabla de contingencia de dimensiones 4×4:",
+    "opciones": ["0,816", "0,866", "0,750"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En la fórmula del coeficiente V de Cramer, V = √[χ² / (n · (m - 1))], ¿qué representa el término 'm'?",
+    "opciones": ["El valor más pequeño entre el número de filas y el número de columnas", "El número total de celdillas de la tabla", "La media de las frecuencias marginales"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla de contingencia de 3 filas y 5 columnas con n = 150 sujetos, se obtiene un valor de χ² = 30. Calcule el coeficiente V de Cramer:",
+    "opciones": ["0,316", "0,224", "0,447"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla de contingencia de 4 filas y 2 columnas con n = 200 sujetos, se obtiene un estadístico χ² = 32. Calcule el valor del coeficiente V de Cramer:",
+    "opciones": ["0,400", "0,231", "0,160"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Cuando trabajamos con tablas de contingencia de 2×2, ¿qué relación existe entre el valor absoluto del coeficiente φ (phi) y el coeficiente V de Cramer?",
+    "opciones": ["Son exactamente iguales", "El coeficiente V siempre es el doble que phi", "El coeficiente phi siempre es mayor que V"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "¿Por qué el coeficiente φ (phi) puede tomar valores negativos mientras que C y V son siempre mayores o iguales a cero?",
+    "opciones": ["Porque en el numerador de phi se restan los productos cruzados de las celdas sin elevar al cuadrado", "Porque phi se calcula a partir de la raíz cuadrada de χ²", "Porque phi solo se aplica a variables cuantitativas"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla 2×2, las frecuencias observadas son: n11 = 10, n12 = 20, n21 = 30, n22 = 40. Sin necesidad de calcular el denominador, ¿qué signo tendrá el coeficiente φ (phi)?",
+    "opciones": ["Negativo", "Positivo", "Será igual a cero"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Calcule el coeficiente φ (phi) para una tabla 2×2 con las siguientes frecuencias: n11 = 10, n12 = 20, n21 = 30, n22 = 40:",
+    "opciones": ["-0,091", "0,091", "-0,200"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla 2×2 tenemos las siguientes frecuencias conjuntas: n11 = 30, n12 = 10, n21 = 15, n22 = 45. Calcule el coeficiente φ (phi):",
+    "opciones": ["0,480", "0,350", "-0,480"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla 2×2 se observa: n11 = 20, n12 = 30, n21 = 10, n22 = 15. ¿Cuánto vale el estadístico χ²?",
+    "opciones": ["0", "1,50", "5,00"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Si en una tabla de contingencia todas las frecuencias empíricas coinciden exactamente con las frecuencias teóricas, ¿cuál será el valor de χ², C y V?",
+    "opciones": ["Todos valdrán 0", "χ² valdrá 0, pero C y V valdrán 1", "Todos valdrán 1"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "¿Qué índice de asociación es el más adecuado para estudiar la relación entre dos variables medidas a nivel ordinal?",
+    "opciones": ["Coeficiente de correlación por rangos de Spearman", "Coeficiente C de contingencia", "Estadístico χ²"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una muestra de n = 6 sujetos, la suma de las diferencias al cuadrado entre los rangos de dos variables ordinales es Σd² = 14. Calcule el coeficiente de correlación de Spearman:",
+    "opciones": ["0,600", "0,400", "0,800"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Para n = 8 sujetos, la suma de los cuadrados de las diferencias entre los rangos de X e Y es Σd² = 84. Calcule el coeficiente de correlación por rangos de Spearman:",
+    "opciones": ["0,000", "0,500", "-0,500"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En un grupo de n = 5 pacientes evaluados en dos pruebas ordinales, las diferencias de rangos (di) son: 0, 0, 0, 0, 0. ¿Cuál es el valor del coeficiente de Spearman?",
+    "opciones": ["1", "0", "-1"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una muestra de n = 5 sujetos, los rangos en X son (1, 2, 3, 4, 5) y los rangos en Y son (5, 4, 3, 2, 1). Calcule el coeficiente de correlación de Spearman:",
+    "opciones": ["-1", "1", "0"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Al ordenar las puntuaciones de 6 sujetos de menor a mayor para calcular Spearman, dos sujetos empatan en las posiciones 3ª y 4ª. ¿Qué rango promedio se les debe asignar a ambos?",
+    "opciones": ["3,5", "3", "4"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Tres sujetos empatan en las posiciones 2ª, 3ª y 4ª al asignar rangos para el coeficiente de Spearman. ¿Qué rango les corresponde?",
+    "opciones": ["3", "2,5", "3,5"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "¿Qué ocurre con el coeficiente de correlación de Spearman si no hay empates en los rangos de las variables?",
+    "opciones": ["Coincide exactamente con el coeficiente de correlación de Pearson calculado sobre los rangos", "Siempre es mayor que el coeficiente de Pearson", "Solo puede tomar valores positivos"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla de contingencia, ¿qué nombre recibe la distribución de frecuencias unidimensional que informa del número de observaciones para cada valor de X prescindiendo de Y?",
+    "opciones": ["Distribución marginal de X", "Distribución condicionada de X", "Distribución conjunta"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla de contingencia con n = 120 sujetos, la frecuencia conjunta de la casilla (x2, y3) es n23 = 18. ¿Cuál es el porcentaje del total (P23) correspondiente a esa casilla?",
+    "opciones": ["15%", "18%", "20%"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla de contingencia, la fila correspondiente a 'Mujer' tiene un total marginal de 45 casos, distribuidos en tres columnas con frecuencias 25, 15 y 5. ¿Cuál es el porcentaje condicionado a 'Mujer' de la primera columna?",
+    "opciones": ["55,56%", "25,00%", "33,33%"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "¿Qué representación gráfica es adecuada para mostrar conjuntamente dos variables cualitativas a partir de una tabla de contingencia?",
+    "opciones": ["Diagrama de barras conjunto (adosadas o apiladas)", "Diagrama de dispersión", "Histograma acumulado"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Cuando construimos un diagrama de barras apiladas utilizando porcentajes condicionados a las categorías de la variable del eje horizontal, ¿qué altura alcanzan todas las barras?",
+    "opciones": ["100%", "La frecuencia marginal de cada grupo", "50%"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En un estudio con n = 100 sujetos se obtiene un estadístico χ² = 25. Calcule el valor del coeficiente de contingencia C:",
+    "opciones": ["0,447", "0,250", "0,500"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla de contingencia 3×3 con n = 100 sujetos se obtiene χ² = 50. Calcule el coeficiente V de Cramer:",
+    "opciones": ["0,500", "0,707", "0,250"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una muestra de n = 80 personas, la variable X (Fumar: Sí/No) y la variable Y (Deporte: Sí/No) presentan los siguientes datos: Sí-Sí = 10, Sí-No = 30, No-Sí = 30, No-No = 10. Calcule χ²:",
+    "opciones": ["20", "10", "40"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Con los siguientes datos de 80 personas: Fumar Sí / Deporte Sí = 10; Fumar Sí / Deporte No = 30; Fumar No / Deporte Sí = 30; Fumar No / Deporte No = 10. Calcule el coeficiente φ (phi):",
+    "opciones": ["-0,500", "0,500", "-0,250"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla de contingencia de 2 filas y 3 columnas, los totales marginales de las filas son 60 y 40 (n = 100). Los totales marginales de las columnas son 20, 50 y 30. ¿Cuál es la frecuencia teórica de la casilla (Fila 2, Columna 2)?",
+    "opciones": ["20", "30", "12"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla de contingencia 2×3 con n = 100, la fila 1 suma 60 y la columna 3 suma 30. Si la frecuencia observada en la casilla (1,3) es 24, ¿cuánto aporta esa única casilla al sumatorio de χ²?",
+    "opciones": ["2,00", "6,00", "1,50"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una muestra de n = 50 sujetos se obtiene un valor de χ² = 12,5. Calcule el coeficiente de contingencia C:",
+    "opciones": ["0,447", "0,250", "0,500"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Si en una tabla de contingencia de 3 filas y 4 columnas con n = 120 se obtiene un valor de χ² = 24, ¿cuál es el valor del coeficiente V de Cramer?",
+    "opciones": ["0,316", "0,258", "0,447"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "¿Por qué no es correcto hablar de 'relación lineal' al interpretar un coeficiente φ (phi) positivo o negativo?",
+    "opciones": ["Porque las variables cualitativas no tienen métricas de intervalo o razón que permitan ajustar una recta", "Porque el coeficiente phi siempre es positivo", "Porque phi solo mide variables ordinales"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Si en una tabla 2×2 intercambiamos el orden de las dos columnas entre sí, ¿qué ocurre con el valor del coeficiente φ (phi)?",
+    "opciones": ["Mantiene su valor absoluto pero cambia de signo", "Cambia completamente su magnitud numérica", "Se vuelve igual a cero"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En un estudio con n = 7 sujetos, las diferencias entre los rangos de dos variables ordinales (di) son: 1, -1, 2, -2, 0, 1, -1. Calcule el coeficiente de correlación de Spearman:",
+    "opciones": ["0,786", "0,214", "0,857"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En un grupo de n = 9 sujetos, la suma de las diferencias de rangos al cuadrado es Σd² = 30. Calcule el coeficiente de correlación por rangos de Spearman:",
+    "opciones": ["0,750", "0,250", "0,833"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Calcule el coeficiente de correlación de Spearman para n = 10 sujetos sabiendo que Σd² = 165:",
+    "opciones": ["0,000", "0,500", "-0,500"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Para una muestra de n = 10 sujetos, la suma de las diferencias de rangos al cuadrado es Σd² = 330. Calcule el coeficiente de Spearman:",
+    "opciones": ["-1,000", "1,000", "0,000"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla de contingencia de 200 sujetos, una casilla tiene una frecuencia observada ne = 40 y una frecuencia teórica nt = 50. ¿Cuál es el valor del término (ne - nt)² / nt para esa casilla?",
+    "opciones": ["2,0", "0,2", "10,0"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla de contingencia 2×2 con n = 60, las frecuencias observadas son: n11 = 20, n12 = 10, n21 = 10, n22 = 20. Calcule el valor de χ²:",
+    "opciones": ["6,67", "3,33", "10,00"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Con los datos n11 = 20, n12 = 10, n21 = 10, n22 = 20 (n = 60), calcule el coeficiente φ (phi):",
+    "opciones": ["0,333", "0,667", "-0,333"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una investigación con 50 sujetos, se obtiene un coeficiente de contingencia C = 0,048. ¿Cómo se interpreta este resultado?",
+    "opciones": ["La relación entre las variables es prácticamente nula", "Existe una asociación intensa entre las variables", "Hay una relación inversa perfecta"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Si queremos analizar la asociación entre 'Tipo de terapia' (Cognitiva, Conductual, Sistémica) y 'Mejoría clínica' (Sí, No), ¿qué coeficientes podemos calcular?",
+    "opciones": ["χ², C de contingencia y V de Cramer", "Coeficiente φ y Spearman", "Spearman y V de Cramer"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla de contingencia de 5 filas y 5 columnas, ¿cuál es el valor máximo que puede alcanzar el coeficiente de contingencia C?",
+    "opciones": ["0,894", "0,800", "0,949"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla de contingencia de 2 filas y 4 columnas con n = 100 sujetos, se obtiene un valor de χ² = 25. Calcule el coeficiente V de Cramer:",
+    "opciones": ["0,500", "0,289", "0,354"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla de contingencia, la suma de todas las frecuencias conjuntas (nij) es siempre igual a:",
+    "opciones": ["El tamaño total de la muestra (n)", "100", "1"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla de contingencia, si sumamos todos los porcentajes condicionados a una fila determinada (por ejemplo, la fila de 'Hombres'), ¿qué resultado obtenemos?",
+    "opciones": ["100%", "El porcentaje marginal de los hombres", "Depende del tamaño de la muestra"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una muestra de n = 4 sujetos, las puntuaciones en X son (10, 20, 30, 40) y en Y son (5, 15, 10, 20). Calcule el coeficiente de correlación por rangos de Spearman:",
+    "opciones": ["0,800", "0,600", "1,000"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En un estudio con n = 5 sujetos, las puntuaciones en X son (2, 4, 6, 8, 10) y en Y son (9, 7, 8, 3, 1). Calcule el coeficiente de correlación de Spearman:",
+    "opciones": ["-0,900", "-0,800", "-0,700"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una muestra de n = 4 sujetos, las puntuaciones en X son (12, 18, 25, 30) y en Y son (40, 10, 35, 20). Calcule el coeficiente de Spearman:",
+    "opciones": ["-0,400", "0,400", "-0,800"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En un grupo de n = 6 sujetos, las diferencias de rangos entre X e Y son: 2, -1, 0, 1, -2, 0. Calcule el coeficiente de correlación de Spearman:",
+    "opciones": ["0,714", "0,286", "0,829"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla 2×2, las frecuencias observadas son: n11 = 40, n12 = 10, n21 = 20, n22 = 30 (n = 100). Calcule el valor de χ²:",
+    "opciones": ["16,67", "12,50", "20,00"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Con los datos n11 = 40, n12 = 10, n21 = 20, n22 = 30 (n = 100), calcule el coeficiente φ (phi):",
+    "opciones": ["0,408", "0,167", "0,500"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Si en una investigación con n = 100 sujetos se obtiene un estadístico χ² = 16,67, ¿cuál es el valor del coeficiente de contingencia C?",
+    "opciones": ["0,378", "0,143", "0,408"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "¿Cuál es la fórmula correcta para calcular la frecuencia teórica (nt) de una celdilla en una tabla de contingencia?",
+    "opciones": ["(Total fila × Total columna) / n", "(Total fila + Total columna) / n", "(ne × n) / Total fila"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla de contingencia, ¿qué ocurre si la relación entre las dos variables cualitativas es simétrica (ninguna se considera explicativa de la otra)?",
+    "opciones": ["Se puede utilizar cualquiera de los tres tipos de porcentajes (del total, por filas o por columnas)", "Solo se pueden calcular porcentajes por filas", "No se puede construir una tabla de contingencia"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla 2×2, los totales marginales de las filas son 30 y 70 (n = 100), y los totales marginales de las columnas son 40 y 60. Si la frecuencia observada en la casilla (1,1) es 18, ¿cuál es el valor de χ² de toda la tabla?",
+    "opciones": ["7,14", "3,57", "10,20"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla 2×2 con n = 100, se obtiene χ² = 7,143. Calcule el coeficiente V de Cramer:",
+    "opciones": ["0,267", "0,071", "0,534"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una muestra de n = 200 sujetos se obtiene χ² = 36 en una tabla de contingencia 3×3. Calcule el coeficiente V de Cramer:",
+    "opciones": ["0,300", "0,424", "0,180"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una muestra de n = 200 sujetos se obtiene χ² = 36. Calcule el coeficiente de contingencia C:",
+    "opciones": ["0,391", "0,153", "0,300"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla de contingencia de 2 filas y 2 columnas con n = 50 sujetos, las frecuencias observadas son: n11 = 15, n12 = 10, n21 = 5, n22 = 20. Calcule el coeficiente φ (phi):",
+    "opciones": ["0,408", "0,204", "0,500"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En un grupo de n = 50 sujetos con n11 = 15, n12 = 10, n21 = 5, n22 = 20, calcule el valor del estadístico χ²:",
+    "opciones": ["8,33", "4,17", "12,50"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "¿Qué rango de valores puede adoptar el coeficiente de correlación por rangos de Spearman (rs)?",
+    "opciones": ["Entre -1 y +1", "Entre 0 y +1", "Entre 0 e infinito"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una muestra de n = 7 sujetos, la suma de las diferencias al cuadrado entre los rangos de dos variables ordinales es Σd² = 28. Calcule el coeficiente de Spearman:",
+    "opciones": ["0,500", "0,250", "0,750"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una muestra de n = 7 sujetos, la suma de las diferencias al cuadrado entre los rangos de dos variables ordinales es Σd² = 56. Calcule el coeficiente de Spearman:",
+    "opciones": ["0,000", "0,500", "-0,500"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una muestra de n = 7 sujetos, la suma de las diferencias al cuadrado entre los rangos de dos variables ordinales es Σd² = 84. Calcule el coeficiente de Spearman:",
+    "opciones": ["-0,500", "0,500", "-0,250"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla 2×2, las frecuencias observadas son: n11 = 5, n12 = 25, n21 = 25, n22 = 5 (n = 60). Calcule el coeficiente φ (phi):",
+    "opciones": ["-0,667", "0,667", "-0,333"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Con los datos n11 = 5, n12 = 25, n21 = 25, n22 = 5 (n = 60), calcule el estadístico χ²:",
+    "opciones": ["26,67", "13,33", "40,00"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "Si en una tabla de contingencia de 4 filas y 4 columnas se obtiene C = 0,65, sabiendo que Cmáx = 0,866, ¿qué intensidad tiene la relación entre las variables?",
+    "opciones": ["Relación media-alta, ya que 0,65 se aproxima bastante al máximo posible (0,866)", "Relación casi nula, porque está lejos de 1", "Independencia total"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "¿Por qué se desaconseja el uso de la variación del coeficiente φ (phi) para variables politómicas (más de dos categorías)?",
+    "opciones": ["Porque en variables politómicas no tiene un valor máximo fijo, lo que dificulta su interpretación", "Porque solo puede dar valores negativos", "Porque exige que las variables sean continuas"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una muestra de n = 6 sujetos, las puntuaciones en X son (5, 10, 15, 20, 25, 30) y en Y son (2, 8, 6, 12, 10, 14). Calcule el coeficiente de correlación por rangos de Spearman:",
+    "opciones": ["0,886", "0,771", "0,943"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "En una tabla de contingencia, el subíndice 'n+2' hace referencia a:",
+    "opciones": ["La frecuencia marginal de la segunda columna (valor y2)", "La frecuencia marginal de la segunda fila (valor x2)", "La frecuencia conjunta de la fila 1 y columna 2"],
+    "correcta": 0
+  }
+  ,{
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una muestra de 100 niños de 12 meses, la estatura en centímetros se agrupa en intervalos enteros siendo el inferior 70-72 cm y el superior 79-81 cm. Calcule la amplitud total o rango mediante límites exactos:",
+    "opciones": ["11 cm", "12 cm", "11,5 cm"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Dadas las puntuaciones de Cociente Intelectual de 5 alumnos: 122, 130, 124, 123 y 135, ¿cuál es el rango o amplitud total de la variable?",
+    "opciones": ["13", "14", "13,5"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una prueba de ansiedad cuyos resultados se miden con precisión de una décima, el intervalo inferior es 1,0-4,9 y el superior es 20,0-23,9. ¿Cuál es la amplitud total con límites exactos?",
+    "opciones": ["22,9", "23,0", "23,9"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En un grupo de 50 sujetos, la puntuación mínima en tiempo de reacción es 210 ms y la máxima es 385 ms (unidad de medida = 1 ms). Si los datos no están agrupados en intervalos, la amplitud total vale:",
+    "opciones": ["175 ms", "176 ms", "174 ms"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una distribución agrupada en intervalos enteros donde el intervalo más bajo es 1-5 y el más alto es 26-30, calcule la amplitud total utilizando límites exactos:",
+    "opciones": ["29", "30", "29,5"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Si en una distribución el primer cuartil vale Q1 = 18,5 y el tercer cuartil vale Q3 = 31,2, ¿cuál es el valor de la amplitud intercuartil (AI)?",
+    "opciones": ["12,7", "24,85", "49,7"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una muestra de 1000 alumnos de ESO evaluados en razonamiento abstracto, se sabe que la proporción acumulada hasta el límite superior exacto 24,5 es pa = 0,25 y hasta el límite superior exacto 36,5 es pa = 0,75. Calcule la amplitud intercuartil:",
+    "opciones": ["8", "12", "16"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una distribución de 40 alumnos, para calcular la amplitud intercuartil se obtiene que el percentil 75 es P75 = 13,63 y el percentil 25 es P25 = 4,35. ¿Cuánto vale la amplitud intercuartil?",
+    "opciones": ["9,28", "8,99", "17,98"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una clase de 40 estudiantes evaluados en extraversión, el percentil 75 calculado es 24,68 y el percentil 25 es 18,21. Determine la amplitud intercuartil:",
+    "opciones": ["6,47", "21,45", "42,89"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una tabla de frecuencias agrupadas de n = 80 sujetos, el intervalo crítico para Q1 es [2,5-3,5] con frecuencia acumulada inferior nd = 15, frecuencia del intervalo nc = 10 y amplitud I = 1; el intervalo crítico para Q3 es [5,5-6,5] con nd = 56, nc = 12 e I = 1. Calcule la amplitud intercuartil (Q3 - Q1):",
+    "opciones": ["2,83", "3,00", "2,50"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Dadas las 5 puntuaciones de Cociente Intelectual: 122, 130, 124, 123 y 135 (cuya media es 126,8), calcule el valor de la desviación media (DM):",
+    "opciones": ["4,56", "3,78", "2,40"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Un grupo de 4 pacientes obtiene las siguientes puntuaciones en una escala de depresión: 10, 14, 18 y 22. Calcule la desviación media:",
+    "opciones": ["4", "0", "16"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una muestra de 5 sujetos se registran las puntuaciones: 2, 4, 6, 8 y 10. ¿Cuánto vale la desviación media (DM)?",
+    "opciones": ["2,4", "0,0", "3,0"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Para las notas obtenidas por 4 estudiantes: 4, 5, 7 y 8, sabiendo que la media aritmética es 6, calcule la desviación media:",
+    "opciones": ["1,5", "2,0", "1,0"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Las puntuaciones de ansiedad de 5 alumnos son: 5, 13, 4, 15 y 3. Sabiendo que la media es 8 y que la suma de sus cuadrados es Σ Xi^2 = 444, calcule la varianza muestral (S_X^2):",
+    "opciones": ["24,8", "31,0", "4,98"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Las notas medias de 5 alumnos al finalizar el curso son: 5,7; 8,4; 6,0; 6,1 y 8,6. Sabiendo que Σ Yi = 34,8 y Σ Yi^2 = 250,22, calcule la varianza muestral:",
+    "opciones": ["1,60", "2,00", "1,26"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una muestra de 100 estudiantes evaluados en tiempo de reacción, se conoce que Σ ni·Xi^2 = 12.132.725 y la media es 347,5 ms. Calcule la varianza de la distribución:",
+    "opciones": ["571,00", "23,90", "576,77"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Para la estatura de 100 niños de 12 meses se tiene que Σ ni·Xi = 7.475 y Σ ni·Xi^2 = 559.465. Calcule la varianza muestral:",
+    "opciones": ["7,09", "2,66", "7,16"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una distribución de 250 observaciones agrupadas en intervalos con marca de clase Xi, se obtiene Σ ni·Xi^2 = 160.750 y una media aritmética igual a 25. ¿Cuál es el valor de la varianza?",
+    "opciones": ["18,0", "4,24", "18,07"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En un grupo de 40 alumnos evaluados sobre 10 puntos, la suma de los cuadrados de las puntuaciones ponderadas por su frecuencia es Σ ni·Xi^2 = 1.540 y la media es 5,9. Calcule la varianza:",
+    "opciones": ["3,69", "1,92", "3,78"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una tabla de frecuencias relativas (pi) donde la media aritmética es 5,9, se ha calculado que el sumatorio Σ pi·Xi^2 es igual a 38,5. ¿Cuánto vale la varianza?",
+    "opciones": ["3,69", "32,60", "1,92"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una muestra de 20 alumnos evaluados en ansiedad ante los exámenes, se cumple que Σ ni·Xi^2 = 3.600 y la media grupal es 11,5. Calcule la varianza:",
+    "opciones": ["47,75", "6,91", "50,26"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una clase de 40 alumnos, los resultados en un test de rendimiento arrojan Σ ni·Xi^2 = 107.790 y una media aritmética exacta de 50. Calcule la varianza muestral:",
+    "opciones": ["194,75", "13,96", "199,74"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una distribución con tamaño muestral n = 60, se conoce que la suma de las desviaciones al cuadrado respecto a la media es Σ ni·(Xi - Media)^2 = 403,934. Calcule la varianza muestral (dividiendo entre n):",
+    "opciones": ["6,73", "6,85", "2,59"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Dada una variable con frecuencias relativas: X1 = 10 (p1 = 0,2), X2 = 20 (p2 = 0,5) y X3 = 30 (p3 = 0,3). Sabiendo que la media es 21, calcule la varianza:",
+    "opciones": ["49", "7", "490"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En un grupo de 200 niños evaluados en matemáticas, los puntos medios de los intervalos y sus frecuencias son: X1=9,5 (n1=30); X2=7,5 (n2=80); X3=5,5 (n3=60); X4=3,5 (n4=20); X5=1,5 (n5=10). Calcule la varianza de la distribución:",
+    "opciones": ["4,20", "2,05", "4,22"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Para las puntuaciones directas de hábitos de estudio de 5 sujetos: 2, 8, 12, 3 y 1 (Media = 5,2), calcule la desviación típica muestral (S_X):",
+    "opciones": ["4,17", "17,36", "4,66"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Dadas las 7 puntuaciones en agudeza visual: 20, 6, 9, 6, 12, 8 y 16 (Media = 11), calcule la desviación típica muestral (S_X):",
+    "opciones": ["4,93", "24,29", "5,32"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una distribución de 40 sujetos donde Σ ni·Xi^2 = 107.790 y la media es 50 (varianza = 194,75), ¿cuál es el valor de la desviación típica?",
+    "opciones": ["13,96", "14,13", "97,38"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Si la suma de cuadrados respecto a la media en un grupo de n = 25 sujetos es Σ (Xi - Media)^2 = 400, calcule la desviación típica muestral:",
+    "opciones": ["4,00", "16,00", "4,08"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una muestra de n = 16 participantes, se obtiene Σ Xi = 160 y Σ Xi^2 = 1.744. Calcule la desviación típica muestral:",
+    "opciones": ["3,00", "9,00", "3,10"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una evaluación de 10 sujetos, la suma de las puntuaciones directas es 80 y la suma de sus cuadrados es 730. Calcule la desviación típica muestral:",
+    "opciones": ["3,00", "9,00", "3,16"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Si en una distribución se conoce que Σ Xi^2 / n = 116 y la varianza muestral es 35, ¿cuál es el valor de la media aritmética?",
+    "opciones": ["9,00", "81,00", "12,29"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En un conjunto de datos donde la media es 12 y la desviación típica es 5, calcule el promedio de las puntuaciones elevadas al cuadrado (Σ Xi^2 / n):",
+    "opciones": ["169", "119", "17"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En un estudio con n = 50 sujetos, la media es 20 y la varianza es 16. ¿Cuánto vale la suma total de los cuadrados de las puntuaciones directas (Σ Xi^2)?",
+    "opciones": ["20.800", "416", "19.200"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una muestra de 60 varones evaluados en fluidez verbal, la suma de cuadrados de las desviaciones respecto a la media es Σ ni·(Xi - Media)^2 = 403,934. Calcule la cuasivarianza muestral (s^2):",
+    "opciones": ["6,85", "6,73", "3,54"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Dadas las 5 puntuaciones de un grupo: 10, 12, 14, 16 y 18 (Media = 14), calcule el valor de la cuasivarianza muestral:",
+    "opciones": ["10,0", "8,0", "3,16"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una muestra de n = 25 sujetos, la varianza muestral calculada dividiendo entre n es S_X^2 = 24. ¿Cuál es el valor de la cuasivarianza muestral?",
+    "opciones": ["25,00", "23,04", "24,00"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Si en una muestra de n = 15 sujetos la cuasivarianza muestral es s^2 = 30, ¿cuánto vale la varianza muestral (S_X^2)?",
+    "opciones": ["28,00", "32,14", "29,00"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En un grupo de n = 10 participantes, la suma de los cuadrados de las puntuaciones directas es Σ Xi^2 = 1.090 y la media es 10. Calcule la cuasidesviación típica (s):",
+    "opciones": ["3,16", "3,00", "10,00"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Para los datos: 4, 6, 8 y 10 (n = 4, Media = 7), calcule la cuasivarianza muestral:",
+    "opciones": ["6,67", "5,00", "2,58"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Si en una muestra de n = 41 sujetos la desviación típica muestral es S_X = 4, ¿cuál es el valor de la cuasivarianza muestral?",
+    "opciones": ["16,40", "15,61", "4,05"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Un grupo de alumnos tiene una media de 12 y una varianza de 9 en una prueba X. Si aplicamos a todas las puntuaciones la transformación lineal Y = 3X + 5, calcule la nueva media y la nueva varianza:",
+    "opciones": ["Media = 41 y Varianza = 81", "Media = 41 y Varianza = 32", "Media = 36 y Varianza = 27"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Una variable X tiene desviación típica S_X = 4,5. Si definimos la variable transformada Y = -2X + 10, ¿cuál es el valor de la desviación típica de Y (S_Y)?",
+    "opciones": ["9,0", "-9,0", "19,0"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En un test de atención, la media es 50 y la desviación típica es 8. Si el investigador decide restar 10 puntos a todos los sujetos y dividir el resultado entre 2, es decir Y = (X - 10) / 2, calcule la nueva desviación típica:",
+    "opciones": ["4", "2", "16"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Dada una distribución con media = 20 y varianza = 25, se aplica la transformación Y = 0,4X - 3. ¿Cuánto vale la nueva varianza S_Y^2?",
+    "opciones": ["4,0", "10,0", "1,0"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Si una distribución de puntuaciones X tiene una cuasivarianza de 10 y multiplicamos todas las puntuaciones por b = 3 y sumamos a = 4 (Y = 3X + 4), la nueva cuasivarianza será:",
+    "opciones": ["90", "34", "94"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En un grupo de varones la media en una variable X es 30 y la varianza es 64; en un grupo de mujeres la media en Y es 15 y la varianza es 36. Calcule los coeficientes de variación de ambos grupos (CV_X y CV_Y):",
+    "opciones": ["CV_X = 26,67% y CV_Y = 40,00%", "CV_X = 213,33% y CV_Y = 240,00%", "CV_X = 37,50% y CV_Y = 25,00%"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Un grupo de estudiantes obtiene en inteligencia una media de 108 con desviación típica 6, y en matemáticas una media de 41 con desviación típica 5. Calcule el coeficiente de variación en matemáticas:",
+    "opciones": ["12,20%", "5,56%", "8,20%"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una investigación sobre ansiedad ante los exámenes, el Grupo 1 obtiene una media de 11,5 y desviación típica 6,91; el Grupo 2 obtiene media 7,75 y desviación típica 5,36. Calcule el coeficiente de variación del Grupo 2:",
+    "opciones": ["69,16%", "60,09%", "144,59%"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En un estudio con 500 alumnos, las puntuaciones en lengua tienen media = 47 y varianza = 400. Calcule el coeficiente de variación de la variable lengua:",
+    "opciones": ["42,55%", "851,06%", "23,50%"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Si en una muestra el coeficiente de variación es exactamente del 25% y la media aritmética vale 60, ¿cuál es el valor de la varianza muestral?",
+    "opciones": ["225", "15", "36"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Un test de memoria tiene un coeficiente de variación del 15% y una desviación típica de 9 puntos. Calcule la media aritmética de la prueba:",
+    "opciones": ["60", "135", "1,67"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una distribución de puntuaciones de rendimiento en 40 alumnos, la media es 50, la moda es 50,5 y la desviación típica es 13,96. Calcule el índice de asimetría de Pearson (Ap):",
+    "opciones": ["-0,036", "+0,036", "-0,500"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una distribución unimodal donde la media vale 42, la moda vale 42 y la desviación típica es 5,86, calcule el índice de asimetría de Pearson:",
+    "opciones": ["0,00", "7,17", "1,00"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En un grupo evaluado en velocidad de procesamiento, la media es 34, la moda es 28 y la varianza es 16. Calcule el índice de asimetría de Pearson (Ap):",
+    "opciones": ["+1,50", "+0,375", "-1,50"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Una prueba de habilidad espacial tiene media = 65, moda = 74 y desviación típica = 6. Determine el valor del índice de asimetría de Pearson:",
+    "opciones": ["-1,50", "+1,50", "-0,67"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Si una distribución unimodal tiene un índice de asimetría de Pearson Ap = +0,80, una desviación típica S_X = 5 y una moda Mo = 20, ¿cuánto vale la media aritmética?",
+    "opciones": ["24", "16", "20,16"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Sabiendo que en una distribución unimodal el índice de asimetría de Pearson es Ap = -0,50, la media es 30 y la desviación típica es 8, calcule el valor de la moda:",
+    "opciones": ["34", "26", "30,06"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una muestra de n = 40 alumnos, la suma de las desviaciones al cubo ponderadas es Σ ni·(Xi - Media)^3 = -85,68 y la desviación típica es S_X = 1,92. Calcule el índice de asimetría de Fisher (A_F):",
+    "opciones": ["-0,30", "+0,30", "-1,12"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En un grupo de n = 40 sujetos evaluados en una variable X, se obtiene Σ ni·(Xi - Media)^3 = 201,69 y una desviación típica S_X = 2,28. Calcule el índice de asimetría de Fisher:",
+    "opciones": ["+0,43", "-0,43", "+2,21"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una muestra de n = 50 participantes, la desviación típica es S_X = 2 y la suma de las desviaciones al cubo respecto a la media es Σ (Xi - Media)^3 = 600. Calcule el índice de asimetría de Fisher (A_F):",
+    "opciones": ["+1,50", "+6,00", "+3,00"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Dadas las 5 observaciones: 1, 2, 3, 4 y 10 (Media = 4, S_X = 3,16), sabiendo que Σ (Xi - Media)^3 = 180, calcule el índice de asimetría de Fisher:",
+    "opciones": ["+1,14", "+3,60", "+0,57"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una distribución con n = 100 sujetos y desviación típica S_X = 3, se conoce que Σ ni·(Xi - Media)^3 = -1.350. Calcule el coeficiente de asimetría de Fisher:",
+    "opciones": ["-0,50", "-4,50", "+0,50"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una muestra de n = 40 estudiantes, se conoce que Σ ni·(Xi - Media)^4 = 1.538,44 y la desviación típica es S_X = 1,92. Calcule el coeficiente de curtosis (Cr):",
+    "opciones": ["-0,17", "+2,83", "+0,17"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Para una distribución de n = 40 sujetos con desviación típica S_X = 2,28, se obtiene Σ ni·(Xi - Media)^4 = 2.507,65. Calcule el coeficiente de curtosis (Cr):",
+    "opciones": ["-0,68", "+2,32", "+0,68"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una muestra de n = 50 observaciones con desviación típica S_X = 2, se calcula que Σ (Xi - Media)^4 = 3.200. Calcule el valor del índice de curtosis (Cr):",
+    "opciones": ["+1,00", "+4,00", "-1,00"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En un grupo de n = 100 sujetos con varianza S_X^2 = 9, se obtiene Σ ni·(Xi - Media)^4 = 16.200. Calcule el coeficiente de curtosis (Cr):",
+    "opciones": ["-1,00", "+2,00", "+1,00"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Si en una muestra de n = 20 participantes la desviación típica es S_X = 3 y Σ (Xi - Media)^4 = 4.860, ¿cuánto vale el coeficiente de curtosis (Cr)?",
+    "opciones": ["0,00", "+3,00", "-3,00"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Para construir un diagrama de caja (boxplot) de una distribución donde Q1 = 5,5 y Q3 = 15,5, calcule el límite superior teórico (LS = Q3 + 1,5·AI):",
+    "opciones": ["30,5", "25,5", "45,5"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Con los datos de un grupo donde Q1 = 5,5 y Q3 = 15,5, calcule el límite inferior teórico del diagrama de caja (LI = Q1 - 1,5·AI):",
+    "opciones": ["-9,5", "-4,5", "0,5"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una escala de flexibilidad psicológica se obtienen los cuartiles Q1 = 4 y Q3 = 7. Calcule el límite superior para la detección de valores atípicos leves:",
+    "opciones": ["11,5", "10,0", "16,0"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Con los mismos cuartiles Q1 = 4 y Q3 = 7, calcule el límite inferior para la detección de valores atípicos leves:",
+    "opciones": ["-0,5", "1,0", "-5,0"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una muestra de datos, el percentil 25 es 20 y el percentil 75 es 36. ¿A partir de qué valor superior una observación se considerará un caso atípico extremo (Q3 + 3·AI)?",
+    "opciones": ["84", "60", "52"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Dada una distribución con Q1 = 22 y Q3 = 30, determine el intervalo exacto fuera del cual cualquier puntuación se clasifica como valor atípico leve (LI y LS):",
+    "opciones": ["[10, 42]", "[14, 38]", "[-2, 54]"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En un grupo de pacientes, Q1 = 40 y Q3 = 60. Si el valor mínimo observado en la muestra es 15 y el máximo es 95, determine cuáles de estos dos valores son atípicos según el criterio de 1,5·AI:",
+    "opciones": ["Solo el 95 es atípico (LS = 90), mientras que el 15 está dentro del límite inferior (LI = 10)", "Tanto el 15 como el 95 son atípicos", "Ninguno de los dos es atípico"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una muestra de 40 sujetos la media es 50. Si un alumno obtiene una puntuación directa X = 55, ¿cuál es su puntuación diferencial (xi)?",
+    "opciones": ["+5", "-5", "+1,10"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En un test de hábitos de estudio con 5 alumnos, las puntuaciones directas son: 2, 8, 12, 3 y 1. Calcule la puntuación diferencial del alumno que obtuvo un 3:",
+    "opciones": ["-2,2", "+2,2", "-0,53"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Si en una distribución de puntuaciones la media es 64 y un sujeto presenta una puntuación diferencial de xi = -11,5, ¿cuál fue su puntuación directa X?",
+    "opciones": ["52,5", "75,5", "-52,5"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Dadas 4 puntuaciones diferenciales de una muestra de 5 sujetos: -4, -2, +1 y +5, ¿cuánto vale obligatoriamente la quinta puntuación diferencial?",
+    "opciones": ["0", "+2", "-2"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Un adolescente obtiene una puntuación directa X = 100 en una escala donde la media es 120 y la desviación típica es 10. Calcule su puntuación típica (z):",
+    "opciones": ["-2,0", "+2,0", "-0,2"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una prueba de agudeza visual con media = 11 y desviación típica = 4,93, un sujeto obtiene X = 6. Calcule su puntuación típica z:",
+    "opciones": ["-1,01", "+1,01", "-5,00"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En un test de hábitos de estudio donde la media es 5,2 y la desviación típica es 4,17, un alumno obtiene X = 3. Calcule su puntuación típica z:",
+    "opciones": ["-0,53", "+0,53", "-2,20"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En un examen de Psicología con media = 6,5 y varianza = 2,25, una estudiante saca un 8,75. ¿Cuál es su puntuación típica z?",
+    "opciones": ["+1,50", "+1,00", "+2,25"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Un sujeto obtiene una puntuación típica z = +2,0 en una prueba cuya media es 10 y cuya varianza es 9. Calcule su puntuación directa X:",
+    "opciones": ["16", "28", "12"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En un test de personalidad con media = 45 y desviación típica = 6, una participante obtiene una puntuación típica z = -1,5. ¿Cuál fue su puntuación directa X?",
+    "opciones": ["36", "54", "43,5"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Si un estudiante tiene una puntuación directa X = 82 que equivale a una puntuación típica z = +1,5 en un grupo cuya desviación típica es 8, calcule la media del grupo:",
+    "opciones": ["70", "94", "74"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una distribución con media = 50, un sujeto con puntuación directa X = 38 presenta una puntuación típica z = -2,4. Calcule el valor de la desviación típica (S_X):",
+    "opciones": ["5,0", "25,0", "12,0"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Un aspirante obtiene X = 75 en Razonamiento Verbal (Media = 60, S_X = 10) y X = 48 en Razonamiento Numérico (Media = 40, S_X = 4). Calcule sus puntuaciones típicas z en ambas pruebas respectivamente:",
+    "opciones": ["z = +1,5 en Verbal y z = +2,0 en Numérico", "z = +2,0 en Verbal y z = +1,5 en Numérico", "z = +15 en Verbal y z = +8 en Numérico"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Si a las puntuaciones típicas z de una muestra se les aplica la transformación T = 10z + 50, ¿qué puntuación T corresponde a un sujeto cuya puntuación directa es X = 28 en un test con media = 40 y desviación típica = 8?",
+    "opciones": ["35", "65", "38"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una escala derivada CI con media = 100 y desviación típica = 15 (CI = 15z + 100), ¿qué puntuación CI obtiene un sujeto que en el test original sacó X = 46 siendo la media 38 y la varianza 16?",
+    "opciones": ["130", "115", "70"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En un grupo de 5 vendedores, las puntuaciones en fluidez verbal son: 10, 50, 50, 60 y 20 (Media = 38, S_X = 19,39). Calcule la puntuación típica z del vendedor que obtuvo 20:",
+    "opciones": ["-0,93", "+0,93", "-18,00"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una muestra de 30 alumnos, la media de una prueba es 25 y la cuasivarianza es 16,55 (lo que corresponde a una varianza muestral S_X^2 = 16). Calcule la puntuación típica z de un alumno que obtuvo X = 31:",
+    "opciones": ["+1,50", "+1,47", "+6,00"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Dadas las 4 observaciones de una muestra: 6, 8, 10 y 12, calcule simultáneamente la varianza muestral y la cuasivarianza muestral:",
+    "opciones": ["Varianza = 5,00 y Cuasivarianza = 6,67", "Varianza = 6,67 y Cuasivarianza = 5,00", "Varianza = 2,24 y Cuasivarianza = 2,58"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una distribución simétrica normal con media = 100 y varianza = 225, ¿entre qué dos puntuaciones directas se encuentra aproximadamente el 68% central de los sujetos (Media ± 1·S_X)?",
+    "opciones": ["Entre 85 y 115", "Entre 70 y 130", "Entre 0 y 225"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Si en una distribución normal el 95% central de los datos (Media ± 2·S_X) se sitúa entre las puntuaciones 40 y 80, ¿cuánto valen la media y la varianza?",
+    "opciones": ["Media = 60 y Varianza = 100", "Media = 60 y Varianza = 10", "Media = 60 y Varianza = 400"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En una distribución con n = 10 sujetos, se conoce que Σ Xi = 150 y Σ Xi^2 = 2.410. Calcule el coeficiente de variación (CV):",
+    "opciones": ["26,67%", "106,67%", "16,00%"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Un grupo de 20 pacientes tiene una puntuación total Σ Xi = 400 y Σ Xi^2 = 8.720. Calcule la desviación típica muestral (S_X):",
+    "opciones": ["6,00", "36,00", "6,16"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "Si una variable X tiene media = 15, moda = 12 y varianza = 9, y aplicamos la transformación Y = 2X + 10, calcule el índice de asimetría de Pearson de la nueva variable Y:",
+    "opciones": ["+1,00", "+2,00", "+0,50"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3 - problemas",
+    "pregunta": "En un grupo de 50 sujetos, la media es 40, la mediana es 38, la moda es 35 y la desviación típica es 10. Calcule el índice de asimetría de Pearson (Ap):",
+    "opciones": ["+0,50", "+0,20", "-0,50"],
+    "correcta": 0
+  }
+  ,{
     "tema": "Unidad 2 - repaso",
     "pregunta": "Dadas las puntuaciones directas: 2, 4, 6, 8 y 10, ¿cuál es el valor de la media aritmética?",
     "opciones": ["5,0", "6,0", "6,5"],
