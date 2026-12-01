@@ -6,6 +6,1206 @@ const BBDD_PREGUNTAS = [
   // ================= UNIDAD 2 - REPASO =================
   
   {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En 10 estudiantes se asignan los rangos (sin empates) a un test de dificultades lectoras (X) y a la nota final de Lengua (Y), obteniéndose ∑X = 55, ∑Y = 55, ∑X² = 385, ∑Y² = 385 y ∑XY = 236. Calcule el coeficiente de correlación lineal de Pearson aplicado a estos rangos:",
+    "opciones": ["-0,806", "0,806", "-0,665"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En una muestra de 10 estudiantes se analizan dos variables ordinales con empates en los rangos: nivel de estudios de la madre (X) y calificación en la PAU (Y). Los sumatorios de los rangos son ∑X = 55, ∑Y = 55, ∑X² = 377,5, ∑Y² = 382 y ∑XY = 355,25. Calcule el coeficiente de correlación lineal de Pearson:",
+    "opciones": ["0,703", "0,683", "0,528"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Al calcular la correlación entre dos variables ordinales que presentan numerosos empates en los rangos, el coeficiente de Spearman y el de Pearson aplicado a los rangos arrojan valores ligeramente distintos. ¿Cuál de ellos se debe utilizar?",
+    "opciones": ["El coeficiente de Spearman", "El coeficiente de correlación lineal de Pearson aplicado a los rangos", "El coeficiente V de Cramer"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En 40 participantes se codifican dos variables dicotómicas: Sexo (0 = hombre, 1 = mujer) y Grupo (0 = control, 1 = experimental), obteniéndose ∑X = 17, ∑Y = 20, ∑X² = 17, ∑Y² = 20 y ∑XY = 11. Calcule el coeficiente de correlación de Pearson (equivalente a φ):",
+    "opciones": ["0,253", "0,500", "0,110"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En un grupo de 10 estudiantes (4 mujeres codificadas como 1 y 6 hombres codificados como 0), las mujeres estudian una media de 13,75 horas semanales y los hombres una media de 7,833 horas. Si la desviación típica total de las horas de estudio es Sx = 4,238, calcule el coeficiente biserial-puntual (rbp):",
+    "opciones": ["0,512", "0,684", "0,792"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En una muestra de 10 estudiantes de la UNED se mide motivación (X) y rendimiento (Y), obteniéndose una covarianza Sxy = 3,98 y una varianza de la motivación Sx² = 6,24. Calcule la pendiente (b) de la recta de regresión del rendimiento sobre la motivación:",
+    "opciones": ["0,638", "1,568", "0,746"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Sabiendo que la media de motivación (X) es 6,6, la media de rendimiento (Y) es 5,2 y la pendiente de la recta de regresión de Y sobre X es b = 0,638, calcule la ordenada en el origen (a):",
+    "opciones": ["4,211", "0,989", "1,400"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "La recta de regresión que pronostica el rendimiento académico (Y) a partir de la motivación (X) es Y' = 0,989 + 0,638X. ¿Qué rendimiento se pronostica para un estudiante con una puntuación de 5 en motivación?",
+    "opciones": ["4,179", "3,190", "5,583"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Con la recta de regresión Y' = 0,989 + 0,638X, un estudiante obtuvo una puntuación real en motivación de X = 5 y un rendimiento observado de Y = 6. Calcule el residuo o error de pronóstico (Ei) cometido para este estudiante:",
+    "opciones": ["-1,821", "1,821", "0,821"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En una muestra de 10 estudiantes cuyas puntuaciones pronosticadas en rendimiento tienen media 5,2 y suma de cuadrados ∑Y'² = 295,779, calcule la varianza de las puntuaciones pronosticadas (Sy'²):",
+    "opciones": ["2,538", "4,560", "2,021"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "La recta de regresión que pronostica el bienestar percibido (Y) a partir de los años transcurridos desde el diagnóstico (X) es Y' = 11,06 - 0,81X. ¿Qué puntuación en bienestar se pronostica a un paciente diagnosticado hace 10 años?",
+    "opciones": ["2,96", "19,16", "3,87"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Utilizando la recta de regresión Y' = 11,06 - 0,81X para pronosticar el bienestar (Y) según los años desde el diagnóstico (X), si un paciente con X = 1 año presentó un bienestar observado de Y = 10, ¿cuál es su error de pronóstico (Ei = Y - Y')?",
+    "opciones": ["0,25", "-0,25", "1,06"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En un estudio de regresión lineal simple se sabe que la pendiente de la recta de Y sobre X es b = 0,20, la desviación típica de X es Sx = 6 y la desviación típica de Y es Sy = 2. Calcule el coeficiente de correlación lineal de Pearson (rxy):",
+    "opciones": ["0,067", "0,600", "0,400"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "La recta de regresión de Y sobre X tiene ordenada en el origen a = -2 y pendiente b = 0,20. ¿Qué puntuación en Y se pronosticará a una persona que ha obtenido X = 56?",
+    "opciones": ["13,2", "9,2", "11,2"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Se utiliza la regresión lineal para pronosticar el rendimiento en matemáticas (Y) en función del razonamiento abstracto (X). Sabiendo que la proporción de varianza explicada es 0,64 y que la pendiente de la recta es mayor que 0, ¿cuál es el valor de rxy?",
+    "opciones": ["-0,80", "0,80", "0,41"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En un modelo de regresión lineal simple la proporción de varianza explicada del criterio es 0,64 y la pendiente de la recta de regresión es negativa (b < 0). ¿Cuál es el valor del coeficiente de correlación lineal de Pearson?",
+    "opciones": ["0,80", "-0,80", "-0,36"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Para dos variables cuantitativas X e Y se conoce que Sx = 10, Sy = 2 y la ecuación de la recta de regresión de Y sobre X es Y' = -8 + 0,16X. Calcule el coeficiente de correlación lineal de Pearson (rxy):",
+    "opciones": ["0,80", "-0,80", "0,32"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En una muestra de 40 estudiantes, la recta de regresión que pronostica la calificación en la PAU (Y) a partir de las horas semanales de estudio (X) es Y' = 2,82 + 0,292X. ¿Qué calificación se pronostica para un estudiante que dedica 10 horas semanales?",
+    "opciones": ["5,74", "3,11", "6,24"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Un profesor relaciona las horas de estudio (X) con la calificación (Y) y obtiene la recta Y' = 2 + 1X con una correlación rxy = 0,70. ¿Qué porcentaje de la variabilidad de las calificaciones queda SIN explicar por las horas de estudio?",
+    "opciones": ["49%", "51%", "30%"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En el estudio de la relación entre nivel de arousal (X) y rendimiento (Y) se obtiene un coeficiente de correlación de Pearson rxy = -0,079, pese a que en el diagrama de dispersión se observa una clara forma de U invertida. ¿A qué se debe ese valor cercano a cero?",
+    "opciones": ["A un error en las unidades de medida", "A que el coeficiente de Pearson solo mide relaciones lineales y no detecta relaciones curvilíneas", "A que la covarianza es necesariamente positiva en curvas"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "¿Qué investigador del siglo XIX introdujo el término 'regresión' al observar que los hijos de padres muy altos o muy bajos tendían a regresar hacia la estatura media de la población?",
+    "opciones": ["Karl Pearson", "Francis Galton", "Charles Spearman"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "¿Qué minimiza exactamente el criterio de mínimos cuadrados utilizado para estimar los coeficientes a y b de la recta de regresión lineal?",
+    "opciones": ["La suma de las diferencias simples entre Y e Y'", "La suma de los errores de pronóstico elevados al cuadrado (SCE)", "La varianza de la variable predictora X"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En la ecuación de la recta de regresión Y' = a + bX, ¿cómo se interpreta estadísticamente el coeficiente 'a' (ordenada en el origen)?",
+    "opciones": ["El incremento de Y por cada unidad que aumenta X", "El valor que adopta la variable pronosticada Y' cuando X vale cero", "La proporción de varianza explicada por el modelo"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En la ecuación de la recta de regresión Y' = a + bX, ¿cómo se interpreta el coeficiente 'b' (pendiente)?",
+    "opciones": ["El valor de Y cuando X es igual a su media", "El cambio esperado en los valores de Y por cada incremento de una unidad en X", "La correlación entre las puntuaciones observadas y las pronosticadas"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Si la pendiente de la recta de regresión de Y sobre X es b_yx = 0,4 y la pendiente de la recta de regresión de X sobre Y es b_xy = 0,9, ¿cuál es el valor del coeficiente de correlación lineal de Pearson (rxy)?",
+    "opciones": ["0,36", "0,60", "0,65"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Si la pendiente de la recta de regresión de Y sobre X es b_yx = -0,5 y la pendiente de la recta de regresión de X sobre Y es b_xy = -0,5, ¿cuál es el valor de rxy?",
+    "opciones": ["0,50", "-0,50", "-0,25"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Conociendo que b_yx = 0,8 y b_xy = 0,2, ¿qué porcentaje de la varianza de Y es explicada por X?",
+    "opciones": ["16%", "40%", "50%"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Si dos variables cuantitativas X e Y tienen una correlación rxy = -1, ¿qué signo tendrá necesariamente su covarianza Sxy?",
+    "opciones": ["Positivo", "Negativo", "Puede ser positivo o negativo según las medias"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En una muestra de 10 sujetos se sabe que la covarianza entre X e Y es Sxy = 12, la media de X es 5 y la media de Y es 8. Calcule el valor del sumatorio ∑XY:",
+    "opciones": ["520", "400", "280"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En un grupo de 20 personas la covarianza es Sxy = -4, la media de X es 10 y la media de Y es 6. ¿Cuánto vale ∑XY?",
+    "opciones": ["1280", "1120", "1200"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Se sabe que la covarianza entre X e Y es Sxy = 15, el coeficiente de correlación es rxy = 0,5 y la desviación típica de Y es Sy = 6. Calcule la desviación típica de X (Sx):",
+    "opciones": ["5", "2,5", "10"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Dada una pendiente b = 0,75 de la recta de Y sobre X, una correlación rxy = 0,60 y una desviación típica Sx = 8, calcule la desviación típica de Y (Sy):",
+    "opciones": ["10", "6,4", "9"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Sabiendo que la pendiente de la recta de Y sobre X es b = 1,2, la correlación es rxy = 0,8 y la desviación típica de Y es Sy = 6, calcule la desviación típica de X (Sx):",
+    "opciones": ["4", "9", "5"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Si la varianza de Y es Sy² = 100 y el coeficiente de determinación es rxy² = 0,84, calcule la desviación típica de los errores de pronóstico o error típico de estimación (Sy·x):",
+    "opciones": ["16", "4", "8,4"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En un modelo de regresión lineal simple, la desviación típica de Y es Sy = 5 y la correlación de Pearson es rxy = 0,6. Calcule el error típico de estimación (Sy·x):",
+    "opciones": ["4", "16", "3"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Si la desviación típica de Y es Sy = 10 y la correlación entre X e Y es rxy = 0,8, calcule la desviación típica de las puntuaciones pronosticadas (Sy'):",
+    "opciones": ["6", "8", "64"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En un modelo de regresión lineal con 25 sujetos, la suma de los errores al cuadrado es SCE = 150. Calcule la varianza error (Sy·x²):",
+    "opciones": ["6", "2,45", "12"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Si en una muestra de 50 sujetos la varianza error de un modelo de regresión es Sy·x² = 4,5, ¿cuánto vale la suma de los errores al cuadrado (SCE)?",
+    "opciones": ["225", "11,11", "450"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Para dos variables cuantitativas se tiene Sx = 4, Sy = 5 y rxy = 0,6. Calcule la pendiente de la recta de regresión de X sobre Y (para predecir X a partir de Y):",
+    "opciones": ["0,75", "0,48", "0,60"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Si la media de X es 12, la media de Y es 20, Sx = 3, Sy = 6 y rxy = 0,5, obtenga la ecuación de la recta de regresión de X sobre Y (X' = a' + b'Y):",
+    "opciones": ["X' = 7 + 0,25Y", "X' = 8 + 1Y", "X' = 2 + 0,5Y"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Si la recta de regresión de X sobre Y es X' = 7 + 0,25Y, ¿qué valor de X pronosticamos para un sujeto con Y = 28?",
+    "opciones": ["14", "12", "15"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "¿Por qué la ecuación de regresión de Y sobre X y la de X sobre Y no suelen ser la misma recta (despejando una de la otra)?",
+    "opciones": ["Porque la correlación de Pearson es asimétrica", "Porque en regresión la relación es asimétrica y cada recta minimiza los errores en el eje de su respectiva variable criterio", "Porque la media de X siempre es distinta a la media de Y"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "¿En qué caso concreto coinciden exactamente la recta de regresión de Y sobre X y la de X sobre Y?",
+    "opciones": ["Cuando rxy = 0", "Cuando la relación lineal es perfecta (rxy = 1 o rxy = -1)", "Cuando las medias de X e Y son iguales"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En una muestra de 5 sujetos se obtienen los pares (X, Y): (1, 2), (2, 4), (3, 5), (4, 4) y (5, 5), con ∑X = 15, ∑Y = 20, ∑X² = 55 y ∑XY = 66. Calcule la covarianza Sxy:",
+    "opciones": ["1,2", "2,4", "0,6"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En 5 sujetos se obtienen ∑X = 15, ∑Y = 20, ∑X² = 55, ∑Y² = 86 y ∑XY = 66. Calcule la pendiente (b) de la recta de regresión de Y sobre X:",
+    "opciones": ["0,6", "1,2", "0,5"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En 5 sujetos se tiene ∑X = 15, ∑Y = 20, ∑X² = 55, ∑Y² = 86 y ∑XY = 66. Calcule el coeficiente de correlación lineal de Pearson (rxy):",
+    "opciones": ["0,775", "0,600", "0,894"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En un grupo de 4 sujetos se registran los valores (X, Y): (2, 10), (4, 8), (6, 6) y (8, 4). ¿Cuánto vale el coeficiente de correlación lineal de Pearson?",
+    "opciones": ["-1", "1", "-0,8"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En 4 sujetos con los valores (X, Y): (2, 10), (4, 8), (6, 6) y (8, 4), ¿cuál es el valor de la varianza error (Sy·x²) al pronosticar Y a partir de X?",
+    "opciones": ["1", "0", "4"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Si la covarianza entre X e Y es Sxy = 10 y realizamos las transformaciones lineales U = 2X + 5 y W = 3Y - 1, ¿cuál será la nueva covarianza Suw?",
+    "opciones": ["10", "60", "50"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Si la correlación entre X e Y es rxy = -0,55 y definimos las variables transformadas U = -2X + 4 y W = -5Y + 10, ¿cuál será el valor de ruw?",
+    "opciones": ["0,55", "-0,55", "-1"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Si la correlación entre X e Y es rxy = 0,48 y definimos U = 3X - 7 y W = -2Y + 1, ¿cuál será el valor de ruw?",
+    "opciones": ["0,48", "-0,48", "-0,96"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Una variable X se transforma en Z = 5 - 3X. ¿Cuál es el coeficiente de correlación lineal de Pearson entre X y Z?",
+    "opciones": ["1", "-1", "0"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Según la tabla resumen de coeficientes de correlación (Tabla 5.3 del libro), ¿qué coeficiente debe utilizarse para cuantificar la relación entre dos variables cualitativas nominales (con más de dos categorías)?",
+    "opciones": ["Coeficiente de contingencia C o V de Cramer", "Coeficiente de Spearman", "Coeficiente biserial-puntual"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Si deseamos estudiar la relación entre una variable cuantitativa (puntuación en un test de ansiedad) y una variable dicotómica natural (tener o no hermanos), ¿qué coeficiente es el más apropiado?",
+    "opciones": ["Coeficiente de correlación biserial", "Coeficiente de correlación biserial-puntual (rbp)", "Coeficiente de contingencia C"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Se quiere analizar la relación entre la variable 'rendimiento académico' (cuantitativa) y la variable 'nivel de ingresos' dicotomizada en 'bajo' y 'alto' (con un continuo latente). ¿Qué coeficiente corresponde aplicar?",
+    "opciones": ["Coeficiente de correlación biserial-puntual", "Coeficiente de correlación biserial", "Coeficiente phi (φ)"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En un estudio con 80 participantes, 20 pertenecen al grupo codificado como 1 (media en X = 30) y 60 al grupo codificado como 0 (media en X = 22). Si la desviación típica total de X es Sx = 8, calcule el coeficiente biserial-puntual (rbp):",
+    "opciones": ["0,433", "0,500", "0,325"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En una muestra de 50 personas, 30 están en el grupo 1 (media = 18) y 20 en el grupo 0 (media = 13). Sabiendo que Sx = 5, calcule el coeficiente biserial-puntual (rbp):",
+    "opciones": ["0,490", "0,600", "0,240"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Para una variable dicotómica (p = 0,5 y q = 0,5) y una cuantitativa (Sx = 6), se sabe que el coeficiente biserial-puntual es rbp = 0,5. ¿Cuál es la diferencia entre las medias de ambos grupos (Xp - Xq)?",
+    "opciones": ["3", "6", "12"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En una muestra de 100 sujetos se calcula rbp = -0,40. Si p = 0,64, q = 0,36 y la desviación típica total es Sx = 12, ¿cuál es el valor de la diferencia de medias (Xp - Xq)?",
+    "opciones": ["-10", "10", "-4,8"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En una prueba con 20 sujetos, los 10 que acertaron el ítem (grupo 1) obtuvieron una media de 9 en el test y los 10 que fallaron (grupo 0) una media de 5. Si Sx = 4, calcule rbp:",
+    "opciones": ["0,25", "0,50", "0,75"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En un análisis de regresión lineal múltiple con dos predictoras X1 y X2 se conocen las correlaciones r(Y,X1) = 0,6, r(Y,X2) = 0,4 y r(X1,X2) = 0. Calcule el coeficiente de determinación múltiple (R²):",
+    "opciones": ["0,52", "1,00", "0,24"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Con los datos r(Y,X1) = 0,6, r(Y,X2) = 0,4 y r(X1,X2) = 0,5, calcule el coeficiente de determinación múltiple (R²):",
+    "opciones": ["0,373", "0,520", "0,693"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Calcule el coeficiente de determinación múltiple (R²) sabiendo que r(Y,X1) = 0,6, r(Y,X2) = 0,6 y r(X1,X2) = 0,2:",
+    "opciones": ["0,60", "0,72", "0,50"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Dadas las correlaciones r(Y,X1) = 0,5, r(Y,X2) = -0,5 y r(X1,X2) = -0,2, calcule el coeficiente de determinación múltiple (R²):",
+    "opciones": ["0,417", "0,625", "0,500"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En una regresión múltiple se obtiene r(Y,X1) = 0,4, r(Y,X2) = 0,3 y r(X1,X2) = 0. Calcule el coeficiente de correlación múltiple (R):",
+    "opciones": ["0,25", "0,50", "0,70"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En una matriz de correlaciones entre tres variables X1, X2 e Y, ¿qué valor aparece siempre en la diagonal principal?",
+    "opciones": ["0", "1", "La varianza de cada variable"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Si en una regresión múltiple el coeficiente de determinación es R² = 0,81, ¿cuál es el porcentaje de varianza de Y que NO queda explicada por las variables predictoras?",
+    "opciones": ["81%", "19%", "10%"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "¿Qué rango de valores puede tomar el coeficiente de determinación (rxy² o R²)?",
+    "opciones": ["Entre -1 y 1", "Entre 0 y 1", "Entre 0 e infinito"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En una muestra de 10 sujetos se obtienen ∑X = 50, ∑Y = 80, ∑X² = 340, ∑Y² = 800 y ∑XY = 460. Calcule la covarianza Sxy:",
+    "opciones": ["6", "46", "12"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Con los datos de 10 sujetos: ∑X = 50, ∑Y = 80, ∑X² = 340, ∑Y² = 800 y ∑XY = 460, calcule el coeficiente de correlación lineal de Pearson (rxy):",
+    "opciones": ["0,50", "0,75", "0,60"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Con los datos de 10 sujetos: ∑X = 50, ∑Y = 80, ∑X² = 340 y ∑XY = 460, calcule la pendiente (b) de la recta de regresión de Y sobre X:",
+    "opciones": ["0,667", "1,500", "0,375"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En una muestra de 10 sujetos se sabe que la media de X es 5, la media de Y es 8 y la pendiente de la recta de regresión de Y sobre X es b = 0,667. Calcule la ordenada en el origen (a):",
+    "opciones": ["4,665", "11,335", "3,335"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En una muestra de 20 sujetos se obtienen ∑X = 60, ∑Y = 100, ∑X² = 260, ∑Y² = 680 y ∑XY = 240. Calcule la covarianza Sxy:",
+    "opciones": ["-3", "3", "-12"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Para 20 sujetos se tienen los sumatorios ∑X = 60, ∑Y = 100, ∑X² = 260, ∑Y² = 680 y ∑XY = 240. Calcule el coeficiente de correlación lineal de Pearson (rxy):",
+    "opciones": ["-0,50", "-0,75", "0,50"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En un estudio con 50 sujetos la covarianza es Sxy = 0. ¿Cuál será el valor de la pendiente (b) de la recta de regresión de Y sobre X?",
+    "opciones": ["1", "0", "Igual a la media de Y"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Si el coeficiente de correlación lineal de Pearson entre X e Y es rxy = 0, ¿qué puntuación pronosticará la recta de regresión de Y sobre X para cualquier valor de X?",
+    "opciones": ["Cero (0)", "La media de Y", "La media de X"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Si la correlación entre X e Y es nula (rxy = 0), ¿a qué es igual la varianza error (Sy·x²)?",
+    "opciones": ["A cero (0)", "A la varianza total de Y (Sy²)", "A la varianza de X (Sx²)"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En un modelo de regresión lineal simple, si la correlación es perfecta (rxy = 1 o rxy = -1), ¿cuál es el valor de la varianza explicada (Sy'²)?",
+    "opciones": ["Cero (0)", "Igual a la varianza total de Y (Sy²)", "Igual a 1"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Si en una muestra la varianza total de Y es Sy² = 64 y la varianza error es Sy·x² = 28, calcule la varianza explicada (Sy'²):",
+    "opciones": ["36", "92", "18"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Sabiendo que la varianza explicada es Sy'² = 36 y la varianza total de Y es Sy² = 64, calcule el coeficiente de determinación (rxy²):",
+    "opciones": ["0,5625", "0,7500", "0,4375"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En una regresión lineal con relación directa (b > 0), la varianza explicada es Sy'² = 36 y la varianza total es Sy² = 64. Calcule el coeficiente de correlación lineal de Pearson (rxy):",
+    "opciones": ["0,5625", "0,75", "0,80"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Si la pendiente de la recta de regresión de Y sobre X es b = -2 y la desviación típica de X es Sx = 3, calcule la varianza de las puntuaciones pronosticadas (Sy'²):",
+    "opciones": ["-18", "36", "12"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Si la desviación típica de las puntuaciones pronosticadas es Sy' = 6 y la desviación típica de los errores es Sy·x = 8, calcule la varianza total de la variable criterio (Sy²):",
+    "opciones": ["14", "100", "196"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En un modelo de regresión, Sy' = 6 y Sy·x = 8. ¿Cuál es la desviación típica total de la variable Y (Sy)?",
+    "opciones": ["10", "14", "7"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En un estudio con relación inversa (b < 0) se obtiene Sy' = 6 y Sy·x = 8. Calcule el coeficiente de correlación lineal de Pearson (rxy):",
+    "opciones": ["-0,60", "-0,80", "-0,36"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Dada la recta de regresión Y' = 15 - 0,4X, si la media de X es 10, ¿cuánto vale la media de las puntuaciones observadas en Y?",
+    "opciones": ["11", "19", "4"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Si la recta de regresión de Y sobre X es Y' = 2 + 1,5X y la media de Y es 14, ¿cuál es el valor de la media de X?",
+    "opciones": ["8", "12", "10,67"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En una recta de regresión Y' = a + 2,5X, se sabe que la media de X es 4 y la media de Y es 7. Calcule el valor de la ordenada en el origen (a):",
+    "opciones": ["-3", "3", "17"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Un sujeto obtuvo X = 12 e Y = 18. Si la recta de regresión es Y' = 4 + 1,25X, ¿cuál es el residuo (Ei = Y - Y') para este sujeto?",
+    "opciones": ["-1", "1", "19"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Si para un participante el residuo de regresión es Ei = 2,5 y su puntuación pronosticada fue Y' = 14,5, ¿cuál fue su puntuación real observada en Y?",
+    "opciones": ["12", "17", "14,5"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Al aumentar la correlación lineal entre X e Y (en valor absoluto), ¿qué ocurre con la varianza error (Sy·x²) del modelo de regresión?",
+    "opciones": ["Aumenta", "Disminuye", "Permanece constante"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Respecto a la simetría del coeficiente de correlación lineal de Pearson, se cumple siempre que:",
+    "opciones": ["rxy = ryx", "rxy = 1 / ryx", "rxy = -ryx"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Para poder afirmar que una variable X es la causa de una variable Y, ¿basta con obtener un coeficiente de correlación de Pearson muy próximo a 1?",
+    "opciones": ["Sí, si rxy > 0,80 se demuestra causalidad", "No, la correlación no implica causalidad; se requieren requisitos de diseño experimental", "Sí, siempre que la pendiente sea positiva"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En un grupo de 100 sujetos se conocen Sx² = 16, Sy² = 25 y Sxy = 16. Calcule el coeficiente de correlación de Pearson (rxy):",
+    "opciones": ["0,80", "0,64", "0,40"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Si Sx² = 16, Sy² = 25 y Sxy = 16, calcule la pendiente (b) de la recta de regresión de Y sobre X:",
+    "opciones": ["1", "0,64", "0,80"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Si Sx² = 16, Sy² = 25 y Sxy = 16, calcule la varianza error (Sy·x²) al pronosticar Y a partir de X:",
+    "opciones": ["9", "16", "5"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En una muestra se tiene rxy = -0,5, Sx = 4 y Sy = 12. Calcule la pendiente (b) de la recta de regresión de Y sobre X:",
+    "opciones": ["-1,5", "-0,167", "1,5"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Con los datos media de X = 10, media de Y = 30, rxy = -0,5, Sx = 4 y Sy = 12, escriba la ecuación de la recta de regresión de Y sobre X:",
+    "opciones": ["Y' = 45 - 1,5X", "Y' = 15 - 1,5X", "Y' = 30 - 0,5X"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "Dada la recta de regresión Y' = 45 - 1,5X, ¿qué puntuación pronosticaremos en Y para un sujeto con X = 14?",
+    "opciones": ["24", "66", "21"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5 - Repaso",
+    "pregunta": "En una regresión lineal múltiple con dos predictoras se tienen r(Y,X1) = 0,8, r(Y,X2) = 0,2 y r(X1,X2) = 0. ¿Qué porcentaje de la varianza de Y es explicada conjuntamente por X1 y X2?",
+    "opciones": ["68%", "100%", "64%"],
+    "correcta": 0
+  }
+  ,{
+    "tema": "Unidad 5",
+    "pregunta": "En un grupo de 10 pacientes con anorexia nerviosa se mide la ingesta diaria de calorías (X) y la gravedad de la enfermedad (Y), obteniéndose ∑X = 12900, ∑Y = 33 y ∑XY = 33000. Calcule la covarianza (Sxy) entre ambas variables:",
+    "opciones": ["-957", "957", "-330"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "¿Qué representación gráfica es la más adecuada para estudiar de manera visual la relación entre dos variables cuantitativas?",
+    "opciones": ["Diagrama de barras agrupado", "Diagrama de dispersión", "Histograma de frecuencias acumuladas"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En un grupo de 10 estudiantes se registran la edad (X) y el nivel de motivación (Y), obteniéndose ∑X = 370, ∑Y = 50 y ∑XY = 1850. ¿Cuál es el valor de la covarianza?",
+    "opciones": ["18,5", "0", "-18,5"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En una muestra de 10 estudiantes de la UNED se mide su motivación (X) y su rendimiento (Y), obteniéndose ∑X = 66, ∑Y = 52, ∑XY = 383, ∑X² = 498 y ∑Y² = 316. Calcule la covarianza Sxy:",
+    "opciones": ["3,98", "6,24", "4,56"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "¿Cuál es la principal limitación de la covarianza a la hora de interpretar la intensidad de la relación lineal entre dos variables?",
+    "opciones": ["Solo puede tomar valores positivos", "Depende de las unidades de medida y no tiene valores máximo ni mínimo acotados", "No permite saber si la relación es directa o inversa"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Para dos variables cuantitativas X e Y se conoce que Sxy = 3,98, Sx = 2,498 y Sy = 2,135. Calcule el coeficiente de correlación lineal de Pearson (rxy):",
+    "opciones": ["0,533", "0,746", "0,812"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Se miden las puntuaciones de 5 niños en razonamiento abstracto (X) y razonamiento espacial (Y): (92,5; 100,5), (77,5; 103,5), (100; 105), (107,5; 106,5) y (122,5; 109,5). Calcule la covarianza entre X e Y:",
+    "opciones": ["6", "63", "36"],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si la covarianza entre dos variables X e Y es Sxy = 36, la desviación típica de X es Sx = 15 y la desviación típica de Y es Sy = 3, el coeficiente de correlación lineal de Pearson vale:",
+    "opciones": ["0,6", "0,8", "0,4"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si la relación entre dos variables cuantitativas X e Y tiene forma de 'V' o de 'U' invertida en el diagrama de dispersión, ¿es adecuado utilizar el coeficiente de correlación lineal de Pearson para cuantificarla?",
+    "opciones": ["Sí, porque detecta cualquier tipo de relación funcional", "No, porque el coeficiente de Pearson solo detecta relaciones lineales", "Sí, siempre que la covarianza sea distinta de cero"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En un grupo de 500 niños se mide el razonamiento numérico (X) y la nota en matemáticas (Y), obteniéndose ∑X = 50000, ∑Y = 3500 y ∑XY = 368000. Calcule la covarianza entre X e Y:",
+    "opciones": ["25", "36", "40"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En una muestra de 500 niños se tienen los siguientes datos de dos variables cuantitativas X e Y: ∑X = 50000, ∑Y = 3500, ∑X² = 5112500, ∑Y² = 29000 y ∑XY = 368000. Calcule el coeficiente de correlación lineal de Pearson:",
+    "opciones": ["0,6", "0,8", "0,9"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si el coeficiente de correlación lineal de Pearson entre dos variables X e Y es rxy = 0,8, ¿cómo se interpreta esta relación?",
+    "opciones": ["Las puntuaciones altas en X se corresponden con puntuaciones bajas en Y", "Las puntuaciones bajas en X se corresponden con puntuaciones bajas en Y", "No existe relación lineal entre X e Y"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En 5 pacientes se miden los años desde el diagnóstico de una enfermedad (X) y el deterioro de capacidades motoras (V), obteniendo los pares (1, 1), (3, 2), (6, 5), (8, 5) y (12, 9). Calcule el coeficiente de correlación lineal de Pearson (rxv):",
+    "opciones": ["-0,96", "0,735", "0,984"],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si la covarianza entre dos variables cuantitativas es negativa (Sxy < 0), entonces podemos afirmar con seguridad que:",
+    "opciones": ["La relación lineal es inversa y tanto rxy como la pendiente b son negativas", "La relación lineal es directa pero la ordenada en el origen es negativa", "Las variables son independientes entre sí"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Para dos variables cuantitativas X e Y disponemos de los siguientes datos: media de X = 8, Sx = 2, media de Y = 100, Sy = 10 y Sxy = 18. Calcule el coeficiente de correlación de Pearson:",
+    "opciones": ["0,85", "0,90", "0,72"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En una muestra de 10 pacientes con anorexia se mide la ingesta calórica (X) y el grado de anorexia (Y), obteniéndose ∑X = 12900, ∑Y = 33, ∑XY = 33000, ∑X² = 23910000 y ∑Y² = 125. Calcule rxy:",
+    "opciones": ["-0,885", "0,885", "-0,746"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si en una muestra de niños de Primaria encontramos una correlación de Pearson muy alta entre estatura y razonamiento abstracto, podemos concluir que:",
+    "opciones": ["Tener mayor estatura causa un mejor razonamiento abstracto", "La correlación puede deberse al efecto de una tercera variable, como la edad", "El coeficiente de Pearson se ha calculado mal porque no son variables cuantitativas"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Una variable Y se somete a la transformación lineal Y2 = 2Y + 3. ¿Cuál será el valor del coeficiente de correlación lineal de Pearson entre Y e Y2?",
+    "opciones": ["0,5", "1", "2"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si la correlación lineal de Pearson entre X e Y es rxy = 0,65, y creamos una nueva variable W = 4X + 12, ¿cuál será el valor de la correlación rwy?",
+    "opciones": ["0,65", "2,60", "0,1625"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si la correlación lineal de Pearson entre X e Y es rxy = 0,72, y definimos una nueva variable Z = -3X + 10, ¿cuál será el valor de rzy?",
+    "opciones": ["0,72", "-0,72", "-0,24"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En un grupo de 10 estudiantes se mide el acierto en una pregunta (1 = acierto, 0 = fallo) y la nota total en el examen: los 4 que acertaron sacaron 10, 9, 5 y 8; los 6 que fallaron sacaron 3, 6, 2, 5, 7 y 1. Sabiendo que la desviación típica total de las notas del examen es Sx = 2,835, calcule el coeficiente biserial-puntual (rbp):",
+    "opciones": ["0,691", "0,715", "0,565"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "¿Qué coeficiente de correlación es el más apropiado para estudiar la relación entre una variable dicotómica (sin continuo latente, como el sexo) y una variable cuantitativa?",
+    "opciones": ["Coeficiente phi (φ)", "Coeficiente de correlación biserial-puntual (rbp)", "Coeficiente de correlación biserial"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si queremos estudiar la relación entre una variable cuantitativa y una variable dicotomizada (con un continuo latente, como clasificar el peso en 'alto' y 'bajo'), el coeficiente apropiado es:",
+    "opciones": ["El coeficiente de correlación biserial", "El coeficiente de correlación biserial-puntual", "El coeficiente de Spearman"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En un estudio con 100 participantes, el grupo codificado con 1 (n = 50) obtiene una media de 15 puntos en una escala cuantitativa X, y el grupo codificado con 0 (n = 50) obtiene una media de 10 puntos. Si la desviación típica total es Sx = 5, calcule el coeficiente biserial-puntual (rbp):",
+    "opciones": ["0,25", "0,50", "0,75"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Para calcular el coeficiente de correlación biserial-puntual se dispone de los siguientes datos: media del grupo 1 = 20, media del grupo 0 = 14, Sx = 4, proporción del grupo 1 (p) = 0,36 y proporción del grupo 0 (q) = 0,64. ¿Cuál es el valor de rbp?",
+    "opciones": ["0,72", "0,48", "0,36"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En una muestra de 100 sujetos, 20 pertenecen al grupo codificado como 1 (media en X = 8) y 80 al grupo codificado como 0 (media en X = 12). Si la desviación típica total de X es Sx = 5, calcule el coeficiente biserial-puntual (rbp):",
+    "opciones": ["0,32", "-0,32", "-0,64"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Cuando se calcula el coeficiente de correlación lineal de Pearson entre dos variables dicotómicas codificadas como 0 y 1, el resultado coincide exactamente con:",
+    "opciones": ["El coeficiente V de Cramer", "El coeficiente phi (φ)", "El coeficiente de contingencia C"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En un grupo de 10 estudiantes se analiza la relación entre sexo (codificado 0 = hombre, 1 = mujer) y horas de estudio semanales (X), obteniéndose ∑X = 102, ∑Y = 4, ∑XY = 55, ∑X² = 1220 y ∑Y² = 4. Calcule la correlación biserial-puntual (equivalente a Pearson):",
+    "opciones": ["0,684", "0,542", "0,791"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si aplicamos el coeficiente de correlación lineal de Pearson a los rangos de dos variables ordinales (sin empates), el valor obtenido coincide con:",
+    "opciones": ["El coeficiente phi (φ)", "El coeficiente de correlación de Spearman (rs)", "El coeficiente biserial-puntual"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Con los datos de una muestra de 50 sujetos, se sabe que ∑X = 500, ∑Y = 200 y ∑XY = 2400. ¿Cuál es la covarianza entre X e Y?",
+    "opciones": ["8", "48", "40"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si en una muestra de 25 personas se obtiene ∑XY = 450, una media en X de 4 y una media en Y de 6, calcule la covarianza Sxy:",
+    "opciones": ["6", "-6", "-18"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Sabiendo que el coeficiente de correlación lineal de Pearson entre dos variables es rxy = -0,6, la desviación típica de X es Sx = 5 y la desviación típica de Y es Sy = 8, calcule la covarianza Sxy:",
+    "opciones": ["-24", "24", "-15"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "¿Cuál es la diferencia fundamental entre el objetivo de la correlación y el objetivo de la regresión lineal?",
+    "opciones": ["La correlación es asimétrica y la regresión es simétrica", "La correlación cuantifica la variación conjunta (simétrica) y la regresión busca predecir una variable a partir de otra (asimétrica)", "La correlación requiere variables cualitativas y la regresión variables cuantitativas"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si la pendiente de la recta de regresión de Y sobre X es b = 1,5 y la varianza de X es Sx² = 16, ¿cuánto vale la covarianza Sxy?",
+    "opciones": ["6", "24", "10,67"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Se sabe que la pendiente de la recta de regresión de Y sobre X es b = -0,4 y la desviación típica de X es Sx = 5. Calcule la covarianza Sxy:",
+    "opciones": ["-2", "-10", "-12,5"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En una muestra se obtiene que rxy = 0,8, Sx = 15 y Sy = 3. Calcule la pendiente (b) de la recta de regresión que pronostica Y a partir de X:",
+    "opciones": ["2", "0,50", "0,16"],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si la media de X es 100, la media de Y es 105 y la pendiente de la recta de regresión de Y sobre X es b = 0,16, calcule la ordenada en el origen (a):",
+    "opciones": ["20", "60", "89"],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "¿Cuáles son las tres fases ordenadas al aplicar un modelo de regresión lineal?",
+    "opciones": ["Aplicación, valoración e identificación del modelo", "Identificación del modelo, valoración del modelo y aplicación para predecir", "Valoración, cálculo de la covarianza y diagrama de barras"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En un grupo de 500 niños se tiene media de X = 100, media de Y = 7, Sx = 15, Sy = 3 y rxy = 0,8. Determine la ecuación de la recta de regresión de Y sobre X:",
+    "opciones": ["Y' = 10 - 0,2X", "Y' = 0,16X - 9", "Y' = 20 - 0,16X"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si la recta de regresión que pronostica la nota de matemáticas (Y) a partir de un test de razonamiento numérico (X) es Y' = 0,16X - 9, ¿qué puntuación pronosticaremos a un niño que obtuvo 90 en el test?",
+    "opciones": ["9", "5,4", "5,6"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Dada la ecuación de la recta de regresión Y' = 0,2X + 3, ¿cuál es el valor de la pendiente?",
+    "opciones": ["0,2", "3", "3,2"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Con la recta de regresión Y' = 0,2X + 3, ¿qué puntuación pronosticamos en Y a un sujeto que ha obtenido X = 20?",
+    "opciones": ["4", "7", "10"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En una muestra de 5 niños cuyas puntuaciones en X son 8, 16, 20, 24 y 32, se aplica la recta de regresión Y' = 0,2X + 3. ¿Cuál es la varianza de las puntuaciones pronosticadas (Sy'²)?",
+    "opciones": ["2,56", "4,25", "5,36"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Se sabe que la pendiente de la recta de regresión de Y sobre X es b = 0,2, la desviación típica de X es Sx = 8 y la desviación típica de Y es Sy = 2. Calcule el coeficiente de correlación lineal de Pearson (rxy):",
+    "opciones": ["0,6", "0,7", "0,8"],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si el coeficiente de correlación lineal de Pearson entre X e Y es rxy = 0,8, ¿qué porcentaje de la varianza del criterio Y es explicada por la variable predictora X?",
+    "opciones": ["36%", "49%", "64%"],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En el modelo de regresión lineal simple, ¿a qué equivale siempre la media de los errores o residuos de pronóstico?",
+    "opciones": ["A la media de Y", "A cero (0)", "Al coeficiente de determinación"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En un estudio con 5 pacientes sobre años desde el diagnóstico (X) y bienestar percibido (Y) se obtienen los pares (1, 10), (3, 10), (6, 5), (8, 4) y (12, 2), siendo ∑X = 30, ∑Y = 31, ∑XY = 126 y ∑X² = 254. Calcule la pendiente (b) de la recta de regresión de Y sobre X:",
+    "opciones": ["-0,811", "0,811", "-1,233"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si la recta de regresión del bienestar percibido (Y) sobre los años desde el diagnóstico (X) es Y' = 11,06 - 0,811X, ¿qué puntuación en bienestar se pronostica para un paciente diagnosticado hace 5 años?",
+    "opciones": ["7,01", "15,12", "6,20"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Se analizan la fluidez verbal (X) y las ventas diarias (Y) de 5 comerciales: (10, 2), (50, 4), (50, 5), (60, 3) y (20, 1), siendo ∑X = 190, ∑Y = 15, ∑XY = 670 y ∑X² = 9100. Calcule la pendiente (b) para pronosticar ventas a partir de la fluidez verbal:",
+    "opciones": ["0,053", "0,530", "0,125"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En una muestra de 5 comerciales se mide la fluidez verbal (X) y las ventas diarias (Y), obteniéndose ∑X = 190, ∑Y = 15, ∑XY = 670, ∑X² = 9100 y ∑Y² = 55. Calcule el coeficiente de correlación lineal de Pearson:",
+    "opciones": ["0,73", "-0,73", "0,53"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En un grupo de 10 estudiantes se obtiene ∑X = 20, ∑Y = 30, ∑X² = 50, ∑Y² = 100 y ∑XY = 68. Calcule el coeficiente de correlación lineal de Pearson (rxy):",
+    "opciones": ["0,60", "0,80", "0,90"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Con los datos de 10 sujetos: ∑X = 40, ∑Y = 50, ∑X² = 200, ∑Y² = 290 y ∑XY = 172, calcule el coeficiente de correlación lineal de Pearson (rxy):",
+    "opciones": ["-0,70", "0,70", "-0,56"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "¿Cuál de las siguientes igualdades refleja correctamente la descomposición de la varianza total de la variable criterio (Y) en regresión lineal?",
+    "opciones": ["Sy² = Sy'² + Sy·x²", "Sy² = Sy'² - Sy·x²", "Sy² = Sy'² × Sy·x²"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En una muestra de 10 estudiantes se aplicó una recta de regresión y la suma de los errores al cuadrado fue ∑Ei² = 20,213. Calcule la varianza error (Sy·x²):",
+    "opciones": ["20,213", "2,021", "4,496"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si la varianza de la variable criterio es Sy² = 25 y el coeficiente de correlación lineal de Pearson es rxy = 0,6, calcule la varianza error (Sy·x²):",
+    "opciones": ["9", "16", "15"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si la desviación típica de Y es Sy = 10 y la correlación entre X e Y es rxy = -0,8, ¿cuál es el valor de la varianza error (Sy·x²)?",
+    "opciones": ["64", "36", "20"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Sabiendo que la varianza total de Y es Sy² = 50 y el coeficiente de correlación de Pearson es rxy = 0,8, calcule la varianza explicada (Sy'²):",
+    "opciones": ["32", "18", "40"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En un modelo de regresión lineal simple, si la pendiente es b = 0,5 y la varianza de la variable predictora es Sx² = 40, ¿cuánto vale la varianza de las puntuaciones pronosticadas (Sy'²)?",
+    "opciones": ["20", "10", "80"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si en un modelo de regresión lineal la varianza total de Y es Sy² = 40 y la varianza de las puntuaciones pronosticadas es Sy'² = 15, ¿cuánto vale la varianza error (Sy·x²)?",
+    "opciones": ["25", "55", "15"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En una regresión lineal, la varianza explicada es Sy'² = 18 y la varianza error es Sy·x² = 12. ¿Cuál es la varianza total de la variable criterio (Sy²)?",
+    "opciones": ["6", "30", "15"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si la varianza de las puntuaciones pronosticadas es Sy'² = 9 y la varianza total de la variable criterio es Sy² = 25, ¿qué proporción de la varianza de Y es explicada por X (rxy²)?",
+    "opciones": ["0,36", "0,64", "0,60"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En un estudio de regresión lineal, la varianza total de Y es Sy² = 40 y la varianza error es Sy·x² = 10. Calcule el coeficiente de determinación (rxy²):",
+    "opciones": ["0,25", "0,75", "0,50"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "¿Qué propiedad se cumple siempre respecto a la media de las puntuaciones pronosticadas (Y') en regresión lineal simple?",
+    "opciones": ["Es siempre igual a 0", "Es siempre igual a la media de las puntuaciones observadas en Y", "Es siempre mayor que la media de Y"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si la correlación entre dos variables es rxy = -0,7, ¿qué porcentaje de la varianza de Y NO es explicada por el modelo de regresión?",
+    "opciones": ["49%", "51%", "30%"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si el coeficiente de correlación lineal de Pearson entre X e Y es rxy = -0,9, ¿qué porcentaje de la varianza de Y queda explicada por X?",
+    "opciones": ["90%", "81%", "19%"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En un modelo de regresión con relación inversa (b < 0), la varianza explicada es Sy'² = 16 y la varianza total de Y es Sy² = 25. ¿Cuál es el valor del coeficiente de correlación lineal de Pearson (rxy)?",
+    "opciones": ["0,80", "-0,80", "-0,64"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Sabiendo que en una regresión con relación directa la varianza explicada es Sy'² = 9 y la varianza error es Sy·x² = 16, calcule el coeficiente de correlación lineal de Pearson (rxy):",
+    "opciones": ["0,60", "0,36", "0,75"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si la recta de regresión de Y sobre X es Y' = 3 + 0,5X y un sujeto obtiene X = 10 e Y = 9,5, calcule el error o residuo (Ei) cometido en su pronóstico:",
+    "opciones": ["1,5", "-1,5", "8"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Dada la recta de regresión Y' = 10 + 2X, si un participante tiene una puntuación X = 4 y una puntuación observada Y = 16, ¿cuál es su residuo (Ei)?",
+    "opciones": ["2", "-2", "18"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si la recta de regresión de Y sobre X es Y' = 5 + 0,6X y la media de X es 15, ¿cuánto vale la media de Y?",
+    "opciones": ["9", "14", "15"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "¿Por qué punto concreto del plano cartesiano pasa siempre la recta de regresión lineal simple de Y sobre X?",
+    "opciones": ["Por el origen de coordenadas (0, 0)", "Por el punto formado por las medias de ambas variables (media de X, media de Y)", "Por el punto (1, 1)"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En un estudio sobre la calificación en la PAU (Y) a partir de horas de estudio (X1) y ansiedad ante los exámenes (X2), se obtienen las correlaciones r(Y,X1) = 0,584, r(Y,X2) = -0,793 y r(X1,X2) = -0,185. Calcule el coeficiente de determinación múltiple (R²):",
+    "opciones": ["0,827", "0,970", "0,629"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Se utilizan los ingresos anuales (X1) y la regulación afectiva (X2) para predecir la calidad de vida percibida (Y), con las correlaciones r(Y,X1) = 0,3, r(Y,X2) = 0,8 y r(X1,X2) = -0,1. ¿Qué porcentaje de la variabilidad de la calidad de vida explican ambas predictoras conjuntamente?",
+    "opciones": ["73%", "68%", "79%"],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En un modelo de regresión lineal múltiple con dos variables predictoras X1 y X2 incorrelacionadas entre sí (r(X1,X2) = 0), si r(Y,X1) = 0,5 y r(Y,X2) = 0,6, calcule el coeficiente de determinación múltiple (R²):",
+    "opciones": ["0,61", "0,55", "0,30"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Calcule el coeficiente de determinación múltiple (R²) para predecir Y a partir de X1 y X2 sabiendo que r(Y,X1) = 0,5, r(Y,X2) = 0,5 y r(X1,X2) = 0,5:",
+    "opciones": ["0,500", "0,333", "0,667"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Dadas las correlaciones r(Y,X1) = 0,7, r(Y,X2) = 0,5 y r(X1,X2) = 0,2, calcule el coeficiente de determinación múltiple (R²):",
+    "opciones": ["0,625", "0,740", "0,510"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si en una regresión múltiple se obtienen r(Y,X1) = 0,4, r(Y,X2) = 0,7 y r(X1,X2) = 0,1, ¿cuál es el porcentaje de varianza de Y explicado conjuntamente por X1 y X2?",
+    "opciones": ["60%", "65%", "54%"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si el coeficiente de determinación múltiple en un modelo con dos predictoras es R² = 0,64, ¿cuál es el valor del coeficiente de correlación múltiple (R)?",
+    "opciones": ["0,41", "0,80", "0,32"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En un modelo de regresión múltiple, si las dos variables predictoras X1 y X2 son completamente independientes entre sí (r(X1,X2) = 0), el coeficiente de determinación múltiple R² es igual a:",
+    "opciones": ["La suma de los cuadrados de las correlaciones de cada predictora con Y", "El producto de las correlaciones de cada predictora con Y", "Cero"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Para dos variables cuantitativas X e Y se conoce que Sxy = -21, Sx² = 36 y Sy² = 49. Calcule el coeficiente de correlación lineal de Pearson (rxy):",
+    "opciones": ["-0,50", "-0,35", "0,50"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Sabiendo que la pendiente de la recta de regresión de Y sobre X es b = 0,5, Sx = 6 y Sy = 4, calcule el coeficiente de correlación lineal de Pearson (rxy):",
+    "opciones": ["0,33", "0,75", "0,50"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si la pendiente de la recta de regresión de Y sobre X es b = -1,2, Sx = 3 y Sy = 6, ¿cuál es el valor del coeficiente de correlación de Pearson?",
+    "opciones": ["-0,60", "-0,40", "0,60"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Se conoce que rxy = 0,6, Sxy = 18 y Sx = 5. Calcule la desviación típica de la variable Y (Sy):",
+    "opciones": ["6", "3", "9"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si la covarianza entre X e Y es Sxy = 20, la varianza de X es Sx² = 10 y la varianza de Y es Sy² = 25, ¿cuál es la pendiente de la recta de regresión de X sobre Y (para predecir X a partir de Y)?",
+    "opciones": ["2", "0,8", "0,5"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si la pendiente de la recta de regresión de Y sobre X es b = 1,8, la media de X es 10 y la media de Y es 25, calcule la ordenada en el origen (a):",
+    "opciones": ["7", "43", "18"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Dada una pendiente b = -0,5, una media de X igual a 20 y una media de Y igual a 15, calcule la ordenada en el origen (a) de la recta de regresión de Y sobre X:",
+    "opciones": ["5", "25", "-5"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Con los datos media de X = 5, media de Y = 12, rxy = 0,6, Sx = 2 y Sy = 4, obtenga la ecuación de la recta de regresión de Y sobre X:",
+    "opciones": ["Y' = 6 + 1,2X", "Y' = 12 + 0,3X", "Y' = 10,5 + 0,3X"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Sabiendo que media de X = 8, media de Y = 20, Sxy = -16 y Sx² = 8, ¿cuál es la ecuación de la recta de regresión de Y sobre X?",
+    "opciones": ["Y' = 4 - 2X", "Y' = 36 - 2X", "Y' = 20 - 0,5X"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si la recta de regresión de Y sobre X es Y' = 4,5 + 0,8X, ¿qué valor se pronostica en Y para un sujeto con X = 15?",
+    "opciones": ["16,5", "12,0", "19,5"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Dada la recta de regresión Y' = 22 - 1,5X, calcule la puntuación pronosticada en Y para un sujeto cuya puntuación en X es 6:",
+    "opciones": ["31", "13", "9"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En una muestra se sabe que la media de X es 50, la media de Y es 80 y la pendiente de la recta de regresión de Y sobre X es b = 0,4. ¿Qué puntuación en Y se pronostica para X = 60?",
+    "opciones": ["84", "76", "104"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si dos variables cuantitativas son estadísticamente independientes, ¿qué valor adopta su coeficiente de correlación lineal de Pearson?",
+    "opciones": ["1", "-1", "0"],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si el coeficiente de correlación lineal de Pearson entre dos variables es rxy = 0, ¿podemos asegurar que no existe ningún tipo de relación entre ellas?",
+    "opciones": ["Sí, siempre implica ausencia total de relación", "No, porque puede existir una relación curvilínea intensa entre ambas", "Sí, salvo que las variables sean dicotómicas"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En una muestra de 100 sujetos, 36 pertenecen al grupo codificado como 1 (media en X = 50) y 64 al grupo codificado como 0 (media en X = 40). Si la desviación típica total de X es Sx = 10, calcule el coeficiente biserial-puntual (rbp):",
+    "opciones": ["0,48", "0,64", "0,36"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En una muestra de 20 sujetos se obtiene ∑XY = 1200, una media en X de 10 y una media en Y de 5. Calcule la covarianza Sxy:",
+    "opciones": ["10", "60", "50"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Dada la covarianza Sxy = 27 y la varianza Sx² = 9, ¿cuál es el valor de la pendiente (b) de la recta de regresión de Y sobre X?",
+    "opciones": ["0,33", "3", "9"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "Si la covarianza entre X e Y es Sxy = -18 y la desviación típica de X es Sx = 3, calcule la pendiente (b) de la recta de regresión de Y sobre X:",
+    "opciones": ["-6", "-2", "-0,5"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En un grupo de 4 sujetos se obtienen los pares (X, Y): (2, 4), (4, 6), (6, 8) y (8, 10). Calcule la covarianza Sxy:",
+    "opciones": ["5", "10", "35"],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "¿Qué indica la expresión 'error cuadrático medio' en el contexto de la valoración del modelo de regresión lineal?",
+    "opciones": ["El coeficiente de determinación", "La varianza error (Sy·x²)", "La pendiente de la recta de regresión"],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "En un estudio con dos variables predictoras X1 y X2 incorrelacionadas entre sí (r(X1,X2) = 0), si r(Y,X1) = 0,4 y r(Y,X2) = -0,6, ¿cuál es el coeficiente de determinación múltiple (R²)?",
+    "opciones": ["0,52", "0,20", "0,24"],
+    "correcta": 0
+  }
+  ,{
     "tema": "Unidad 4 - Repaso",
     "pregunta": "En una tabla de contingencia de 2×2 se cruza Sexo (Hombre/Mujer) con Bachillerato (Ciencias/Humanidades) en 34 estudiantes: Hombre (10 Ciencias, 10 Humanidades) y Mujer (3 Ciencias, 11 Humanidades). Calcule la frecuencia teórica correspondiente a Hombre-Ciencias:",
     "opciones": ["7,647", "12,353", "5,353"],
